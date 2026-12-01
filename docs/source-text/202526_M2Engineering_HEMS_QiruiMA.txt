@@ -1,0 +1,298 @@
+
+
+===== PAGE 1 / 12 =====
+Cryptocurrency Financing for Non-Profit Projects
+Example of financing a non-profit medical HEMS in Greece
+´
+Qirui MA, Sidney VERRE, Zhongtian FAN, Bolarinwa SOUHOUIN, Tom KLAJN
+November 2025
+Abstract
+Thisprojectresumesapreventprojectwhichweconstructedadetailedbudgetforestablishingan
+air medical service at Chalkidiki, Greece. In this article, we will discuss the possibility of financing
+such service with NFTs. We will first analyze the business model and risks. Then we will introduce
+a prototype support this financing approach.
+1
+
+===== PAGE 2 / 12 =====
+Contents
+1 Introduction 2
+2 Generic analysis 3
+2.1 Business plan . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+2.2 Risk analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+3 Realization and deployment 4
+3.1 Minting design . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+3.2 Prototype . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+3.3 Future improvements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+4 Conclusion 8
+5 Appendix 9
+1
+
+===== PAGE 3 / 12 =====
+1 Introduction
+Non-Fungible Tokens, as NFTs written in acronym, are one of the most symbolic innovations in the
+development of blockchain technology. Unlike traditional fungible tokens like Bitcoin, NFTs are non-
+fungibility and cannot be replaced equally, making them an ideal technical tool for verifying ownership
+of digital assets. According to Kraken’s definition, NFTs are ”unique digital certificates of ownership
+stored on a blockchain that can represent property rights to images, audio, video, virtual items, or real-
+world assets” [1]. The development of NFTs can be traced back to CryptoPunks and CryptoKitties in
+2017, which first introduced the concept of ”digital scarcity” to the public eye, and thus fueled a wave of
+large-scale digital art and Web3 cultural movements.
+As the ecosystem expands, NFT research has begun to swift from a primary focus on technology and
+speculation toward deeper issues such as social impact and consumer behavior. NFTs are increasingly
+used as tools for social philanthropy and innovation, which enabled artists and creators to directly sup-
+port charitable causes through transparent, blockchain-based mechanisms[2]. By combining donations,
+royalties, and impact tracking directly into smart contracts, NFTs redefine not only who can partic-
+ipate in social philanthropy programs, but also a brand new fundraising method. This technological
+democratization facilitates new forms of community-driven fundraising, reduces reliance on traditional
+intermediaries, and enhances trust through traceable and verifiable funding flows, which for the public
+welfare is a huge progress.
+Recent data and statistical evidence further highlight the growing role of NFTs in social financing[2].
+Reports on crypto philanthropy show a clear upward trend in donations enabled by blockchain-based
+assets, with NFT-driven initiatives emerging as a distinct and rapidly expanding segment. Many annual
+cryptophilanthropyreportsandfundraisingplatformsshowthatNFT-basedcharitycampaignsgenerated
+millionsofdollarsasearlyas2021andhavesinceevolvedintostructuredfundraisingmechanismsadopted
+by non-profit organizations worldwide. Figure 1 shows how cryptos have become a large part of charity.
+Figure 1: Executive summary. Source: 2024 ANNUAL REPORT Crypto Philanthropy Data, Trends &
+Predictions
+Based on these developments, the added value of NFTs has formed multiple dimensions. At the
+technical level, it provides immutable ownership verification, traceability and digital scarcity; At the
+economic level, it brings new monetization methods and long-term royalty mechanisms to creators; At
+the social level, it strengthens community cohesion, brand engagement and public welfare transparency;
+At the symbolic level, it has become an expression of identity and cultural capital in the digital age.
+The superposition of these multi-dimensional values makes NFT not only a technical product but also
+2
+
+===== PAGE 4 / 12 =====
+an important part of the digital social structure, cultural production, and economic value system.
+The purpose of this project is to analyze and create a NFT-based solution to finance the Air medical
+service in Chalkiciki, Greece. In this article, we will divide the project into two parts: a marketing part
+where we will focus on market analysis of the solution and a technology part where we will focus on
+development of the NFT.
+2 Generic analysis
+2.1 Business plan
+Figure 2: HEMS project business plan
+3
+
+===== PAGE 5 / 12 =====
+As shown in Figure 2, the business plan stands for the global marketing conception for the project.
+The objective is to have an overview on the combination of technological innovation, social impact, and
+community-driven financing on this project.
+Theplanfollowsastructuredflowthatbeginswithastory-tellingapproach,aimingtobuildemotional
+engagement and awareness around the mission of air medical services. Through target analysis, bench-
+marking of similar initiatives, and the identification of psychological triggers, the project defines how
+different identities can be motivated to participate. On the base of these conceptions, the NFT design
+and the technical implementation would ensure that the digital assets are clear to invest and accessible
+to the public.
+Ourtargetparticipatescanbelargevaried,includingdonors,NFTcollectors,volunteersandotherso-
+cialactivitiesengagedpeople. TheNFTsolutionprovidesanaccesstomuchmoreprofilesthantraditional
+fundraising.
+At the core of the value proposition are four key added values enabled by blockchain technology:
+transparency, traceability, technology-driven trust, and easy access. Thanks to the characteristics of
+blockchain, NFT allow every participate to visualize donation history and fund allocation, which would
+reinforce donor confidence.
+The revenue is primarily generated on the sales of NFTs. Given the nature of HEMS service is
+non-profit, the NFTs are only available for sell at a fixed price in tiers. A donor can choose between
+different NFT tiers, each corresponding to a specific contribution level, allowing them to support the
+serviceaccordingtotheirdesiredlevelofinvolvement. Thecoststructureoftheprojectismainlydefined
+by three main components, including artwork creation, marketing activities, and technical development.
+The cost present three essential parts for creating and selling NFTs.
+Overall,thisbusinessplanpositionsNFTasanimpactingfinancialtoolthatenablesustainablefund-
+ing, community engagement, and technological transparency for non-profit medical services. It demon-
+strates how digital innovation can be aligned with humanitarian objectives to create measurable social
+value.
+2.2 Risk analysis
+While NFT provides an innovative option for fundraising, this solution also present risks related mainly
+to lack of awareness and confidence.
+According to the NFT awareness and adoption report[3], although general familiarity with NFTs has
+increased significantly, only about 4% of US adults have ever owned an NFT, which can be translated
+as the majority of potential donors still lack the experience or confidence to engage with NFT-based
+fundraising. This risk should therefore be considered the most critical one of the project, as the lack
+of awareness would directly influence users’ participation and the overall effectiveness of the fundraising
+mechanism. If potential donors consider NFTs as complex, unfamiliar, or risky, they may not likely to
+contribute. Consequently, we should make more effort to maximize the awareness of potential donor and
+their confidence.
+AnotherresearchalsoshowstheconfidenceriskofNFTs. InaresearchofDipanjanDas[4],heanalyzed
+a lot of NFT programs regarding their marketing events, fake engagements, fund flows and suggested
+that a large amount of NFT programs are identified as fraud. Our project also disposes to confidence
+risk, so we focused on contract design to let donors mint NFTs on their own and partially reduce the
+confidence risk.
+3 Realization and deployment
+3.1 Minting design
+The global structure would follow the flow chart in Fig3:
+4
+
+===== PAGE 6 / 12 =====
+Figure 3: HEMS project business plan
+The program begins with a identification check. The air medical service performs an administrator
+role that controls global minting permission and individual minting permission. For every donor who
+wants to participate, he/she shall contact the service first to ask for a permission of minting. Thus, the
+program will check first if the administrator has launched minting then if the donor has the permission
+5
+
+===== PAGE 7 / 12 =====
+to mint. If all these checks are passed, the donor can now enter an amount superior than 0.001 ether to
+generate tokens. This amount could be modified on the basis of service’s needs. Besides, the donor is
+able to connect to an accounting contract to visualize how many tokens and how many money he/she
+has generated and donated.
+3.2 Prototype
+1. Environment
+WeconstructedtheprototypeonRemix,anIDEthatcaneasilywritesmartcontractsandtesttheir
+functionalities using virtual accounts. There are two essential files that we imported to construct
+thesmartcontracts: ERC721andOwnable. TheERC721contractdefinesthestandardinterfacefor
+NFTs. Itprovidescorefunctionalitiessuchasminting,ownershipmanagement,andtokentransfers.
+The Ownable contract introduces a basic access-control mechanism by assigning a contract owner
+and restricting sensitive operations to this address. With Ownable, the smart contract can prevent
+manipulations besides the owner.
+We follows a traditional method to stock image for NFTs by using IPFS URIs. To achieve this,
+we prepared the image and a metadata.json file and uploaded them on Pinata Cloud to obtain the
+URIs.
+2. MintcontractThemintcontractisresponsibleforNFTminting. Thecontractdemandsaminimum
+transactionamountof0.001ether. Thenwedefinedtwointerfacestoletmintcontractcallfunctions
+fromothercontracts. Theapproachduestoafailureofpackageimport,wherewewantedtoimport
+directly other two contracts but failed.
+Listing 1: Mint initialization
+1 contract MintContract is ERC721, Ownable {
+2 // infinity token number
+3 uint256 public mintPrice = 0.001 ether;
+4 uint256 private nextTokenId = 1;
+5 string private constant dataURI = "ipfs://
+bafkreiciqrajzhm2qo4qqkcoht5pywgz4n2zmrj4bocngb5b6p5azwrzze";
+6 IPermission public permission;
+7 IAccounting public accounting;
+Listing 2: Interfaces
+1 interface IPermission {
+2 function isMintEnabled() external view returns (bool);
+3 function isAllowed(address user) external view returns (bool);
+4 }
+5
+6 interface IAccounting {
+7 function recordDonation(address donor, uint256 tokenId, uint256 amount,
+uint256 timestamp) external;
+8 }
+In the mint function, the contract will first check if the minting is enabled by administrator. Then
+it will check if the user of the contract is eligible to donate. At the end it will check the minimum
+donation amount. After all the verifications are passed, the contract would process to mint a NFT
+and register it on the blockchain by emitting an event.
+Listing 3: function mint()
+1 function mint() external payable returns (uint256 tokenId){
+2
+3 require(permission.isMintEnabled(), "Minting not enabled");
+4 require(permission.isAllowed(msg.sender), "No minting permission");
+5 require(msg.value >= mintPrice, "Please reach the minimum amount");
+6
+7 tokenId = nextTokenId;
+8 nextTokenId++;
+6
+
+===== PAGE 8 / 12 =====
+9 _safeMint(msg.sender, tokenId);
+10
+11 //register donate event
+12 emit Donation(msg.sender, tokenId, msg.value, block.timestamp);
+13 accounting.recordDonation(msg.sender, tokenId, msg.value, block.
+timestamp);
+14
+15 }
+16 }
+3. Permission control This module designed to govern participant roles and mint behavior. The
+contract maintain mapping roles to differentiate user identities, including administrator and donor
+typically. The administrator can perform different permission assignments. An administrator is
+abletopromoteandcheckanotheraddressasanotheradministrator, inacasewhereweneedmore
+administrators to manage the project. The administrator is able to open or close global minting
+permission, which creates a safe guard for the whole project if there is an attack or an update. He
+is also able to set user permission. In a real situation, we will receive a donation request from a
+donor to give him the permission to donate. This approach is built for compliance of the financing
+and limit the risk exposure.
+Listing 4: Permission control functions
+1 function promoteToAdmin(address user) external onlyAdmin {
+2 roles[user] = Role.Admin;
+3 emit RoleAssigned(user, Role.Admin);
+4 }
+5
+6 function toggleMintPermission() external onlyAdmin {
+7 isMintEnabled = !isMintEnabled;
+8 }
+9
+10 function setUserPermission(address user, bool allowed) external
+onlyAdmin {
+11 isAllowed[user] = allowed;
+12 }
+13
+14 function isAdmin(address user) public view returns (bool) {
+15 return roles[user] == Role.Admin;
+16 }
+17
+18 }
+19 }
+4. Personal accounting This module is designed to provide an accounting function for users. This
+module is interconnected with minting module, giving an easy way for the user to check quickly
+how many tokens are minted and how many money he donated. This module uses a simple access
+control to limit a same address on minting module and accounting module, which means only the
+user himself could have access to his minting history.
+Listing 5: Accounting management
+1
+2 modifier onlyOwner() {
+3 require(msg.sender == owner, "Not owner");
+4 _;
+5 }
+6
+7 modifier onlyMintContract() {
+8 require(msg.sender == mintContract, "Not authorized");
+9 _;
+10 }
+11
+7
+
+===== PAGE 9 / 12 =====
+12 function setMintContract(address mintContractAddress) external
+onlyOwner {
+13 require(mintContractAddress != address(0), "Null address");
+14 mintContract = mintContractAddress;
+15 }
+16
+17 function recordDonation(address donor, uint256 tokenId, uint256 amount,
+uint256 timestamp) external onlyMintContract{
+18 totalRaised += amount;
+19 totalTokens += 1;
+3.3 Future improvements
+Inouropinion,thecurrentprojecthasachievedthebasicdemandsforanNFTfinancingproject. However,
+there are several advanced functionalities remain to be implemented in the future. Firstly, the minting
+module should be extended with a withdraw function that enables an automatic and secure transaction
+of the collected donation funds from the minting module to a treasury address. This approach would
+allow the minting module to automatically transfer donation to our treasury address.
+Furthermore, we plan to further develop the treasury smart contract, making it responsible for re-
+ceiving the withdrawn funds and maintaining a comprehensive on-chain record of all minting-related
+activities. This contract should be interconnected to the permission module, which will retrieve ad-
+ministrators’ address to guarantee an admin-only access to the treasury. Besides, this contract would
+store essential information such as the donor’s address, timestamp of the transaction, donation amount,
+and the number of tokens minted, forming a transparent and auditable log of the project’s fundraising
+performance.
+4 Conclusion
+ThisprojecthasexploredthefeasibilityofusingNFTasadecentralizedandtransparentfinancingmethod
+for a non-profit air medical services dedicated to the HEMS service in Chalkidiki, Greece. By combining
+a structured business analysis with the design and deployment of a smart contract based prototype, this
+project demonstrates how blockchain technology can bridge technologies to a philanthropic financing.
+Overall, the results indicate that our solution can represent a complementary tool for financing.
+Even it comes with commen NFT project related risk, it is truly a solution to be further improved.
+The integration of an automated treasury contract and extended governance mechanisms, could further
+strengthentheaccountability,andlong-termsustainabilityofthisapproach,positioningblockchain-based
+philanthropy as a meaningful component of digital social innovation.
+References
+[1] Kraken Learn team. What is an nft? non-fungible tokens explained, 2024-12-02.
+[2] Maxity.io. The power of nfts for social impact: Why artists are turning to charity, 2023-05-10.
+[3] Gene Petrino Brett Cruz. Nft awareness and adoption report, 2025-10-27.
+[4] Dipanjan Das. Unveiling the risks of nft promotion scams, 2024-06.
+8
+
+===== PAGE 10 / 12 =====
+5 Appendix
+Figure 4: Set permission
+9
+
+===== PAGE 11 / 12 =====
+Figure 5: Set permission
+10
+
+===== PAGE 12 / 12 =====
+Figure 6: Mint
+11

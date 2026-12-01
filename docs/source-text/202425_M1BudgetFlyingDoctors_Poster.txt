@@ -1,0 +1,70 @@
+
+
+===== PAGE 1 / 1 =====
+Projet N° 2025064
+Money funding for Flying Doctor Service
+Qirui MA - Grace ABORE AKODA - Sidney VERRÉ - Nora DE GREGORIO - Claire BILLOU
+Déposant: Qirui MA - Expert : Johannes GOMOLKA - Mentor: Andreas TOPP
+🚁 🎯
+Contexte Objectifs
+Chalcidique est une région rurale en Grèce. Projet vise tous les habitants et touristes de Chalcidique
+Seulement 10 % de la population est à moins de 10 minutes d’un hôpital.
+Estimer le budget nécessaire pour lancer et faire fonctionner
+Peu d’hôpitaux disponibles dans la région.
+l’initiative sur 5 ans
+Difficulté à assurer une prise en charge rapide des urgences graves.
+Identifier des moyens de financement adaptés pour assurer la
+Proposition : création d’un service d’ambulance aérienne à but non
+pérennité du projet
+lucratif.
+Prendre en compte l’évolution actuelle du secteur financier afin de
+Objectif : transporter rapidement les cas critiques vers les centres
+garantir la durabilité
+hospitaliers principaux.
+Comment avons-nous procédé ?
+💰 🧑‍💻
+Budget Financement
+Recherche documentaire sur la région et les besoins médicaux Recherche documentaire sur les moyens innovants de
+Estimation des coûts et simulation financière à l’aide d’hypothèses financement
+Entretiens avec des experts du secteur médical et financier Estimation des résultats possibles sur plusieurs moyens de
+Modélisation budgétaire avec google sheets financement
+Benchmarking de projets similaires en Allemagne et en Australie Développement d’un prototype d’application et étude de NFT
+✅
+Nos résultats
+Le budget a été structuré en 3 grandes catégories :
+CAPEX : s’agit le coût pour acheter les propriétés telle que hélicoptères, équipements
+médicaux, infrastructures
+OPEX fixe : s’agit un coût fixe annuel d’opération telle que salaires du personnel,
+maintenance, assurance
+OPEX variable : s’agit un coût variable dans l’opération du service tel que carburant,
+consommables, selon le nombre d’interventions
+Coût total estimé sur 5 ans : 45.80 millions d’euros
+Besoin de fond pour le déroulement d’un an : 4,67millions d’euros
+Une application qui : NFT:
+Propose aux utilisateurs de payer un Points Positif
+montant arrondi supérieur Frais de création très faibles
+Arrondis catégorisés selon les achats Toutes les transactions sont
+(factures, courses, etc.) traçables
+Application d’arrondi NFT
+Don moyen annuel de 60€ par Marché des NFT en expansion
+utilisateur actif par an
+Objectif : 225 000 utilisateurs dont Points négatifs
+30% d’actifs : 65 000 utilisateurs actifs Les ventes peuvent varier selon
+→
+Difficilement réalisable donc les tendances NFT ou la volatilité
+création de NFT et subventions en des crypto-monnaies
+complément Il faut comprendre les wallets, les
+plateformes NFT
+Beaucoup de projets NFT
+existent déjà c’est un
+environment concurrentiel
+Conclusion et perspectives d’avenir
+Ce projet montre qu’il est financièrement possible de maintenir un service d’ambulance aérienne en Chalcidique, avec un besoin estimé à
+environ 4 millions d’euros par an pour assurer son fonctionnement.
+Pour déployer cette initiative, il serait pertinent de rechercher des partenariats publics et privés afin de lever des fonds significatifs et assurer la
+pérennité du service.
+Nos remerciements
+Nous adressons nos sincères remerciements à M. Gomolka, qui nous a donné l’opportunité de participer à ce projet porteur d’un réel impact
+pour la région de Chalcidique.
+Nous remercions également notre mentor, M. TOPP, pour son accompagnement précieux tout au long des deux derniers mois.
+Enfin, un grand merci à toute notre équipe, qui, malgré la singularité du projet, a su le mener à bien avec détermination et travail.

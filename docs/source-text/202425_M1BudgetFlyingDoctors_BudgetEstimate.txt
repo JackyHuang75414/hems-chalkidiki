@@ -1,0 +1,742 @@
+
+
+===== PAGE 1 / 21 =====
+Budget estimates for Flying Doctor Service in
+Chalkidiki (Greece)
+Johannes GOMOLKA* (Head of department)
+´
+Qirui MA*, Grace ABORE AKODA MAPANGOU*, Sidney VERRE*, Nora DE
+GREGORIO*, Claire BILLOU*
+* EFREI Paris, 30-32 Av. de la R´epublique, Villejuif
+Email: johannes.gomolka@efrei.fr
+May 2025
+Abstract
+Pourpose of your project is to research, and develop innovative forms of financing for non-profit,
+butsocial/medical,communityprojectsupportingahelicopterbasedemergencyservice(HEMS)for
+the Greek region of Chalkidiki. The region of Chalkidiki is a very touristic economy with difficult
+roadaccessacrossthemountains,theonlyavailablehospitalisinPolygyros,ambulancesandmedical
+emergency personell needs betwee 30-45 mins reaction time. Emergency helicopter services can
+improvetheresponsivenessoffirsthelpers. Thedocumentresearchesthefinancialfeasabilityofsuch
+HEMS project, following the examples of the German DRF (https://www.drf-luftrettung.de/), or
+the Australian RFDS (https://www.flyingdoctor.org.au/). It provides a clear budget structure and
+estimationsbuiltalongwiththestructure. Theobjectiveistoensuretheunderstandingofthebudget,
+andenhancefutureworkonit. Thedocumentalsoprovidesademotofinanceonepartofthebudget.
+
+===== PAGE 2 / 21 =====
+Contents
+1 Introduction 2
+2 Description of HEMS Services 3
+2.1 Geographical requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+2.2 Existing HEMS services . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+2.3 HEMS in the UK as example . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+2.4 HEMS Organization . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+2.5 Selection of Aircraft Type . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+2.6 Base and headquarters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+3 Description of budget structure 7
+3.1 Overview . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+3.2 Capital Expenses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+3.3 Operating Expenses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+4 Presentation of estimations 9
+4.1 Overview . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+4.2 CAPEX - One time costs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+4.3 Fixed OPEX per year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+4.4 Variable OPEX per year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+4.5 Estimation of flying hours . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+4.5.1 Interventions for local population . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+4.5.2 Adjustments for tourism season . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+4.5.3 Calculating flying hours . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+4.5.4 Developing 3 year budget plan . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+5 Financing concepts 17
+5.1 Donations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+5.2 Alternative forms of financing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+6 Conclusion 18
+1
+
+===== PAGE 3 / 21 =====
+1 Introduction
+In the year of 1928, an Australian named John Flynn formed a one-year experiment based in Cloncurry,
+Queensland named AIM Aerial Medical Service. The idea was to provide medical services even to the
+mostdistantlocationsofAustraliansettlement,usingthenewlyavailableairtransportationtechnologies.
+The trial was proved to be successful that it became today’s Royal Flying Doctor Service[1]. Similarly,
+anaccidentresultedinthedeathofaGermanyboyinspiredthefoundationofDRF,aGermanyairmed-
+ical service in 1972[2]. Different to Australia, in Germany flying doctor services were established using
+helicopter aircraft to reach patients with otherwise bad road access or critical road transportation times.
+TodayHelicopterbasedemergencyandambulanceservices(HEMS)havebeenestablishedallaroundthe
+world. HEM services focus on providing emergency medical transport for patients who live in a rural
+region, where common ambulance couldn’t be able to reach them in a short delay. The DRF service was
+totally deployed 39,971 times in 2020[2], providing a powerful argument for the success of such service.
+Our objective is to support the establishment of a similar nonprofit organization in Chalkidiki, Greece.
+Located in the northern part of Greece, Chalkidiki possesses 2,918 square kilometers’ ground and has
+a population of 105,908 in 2011[3]. However, the medical resources are quite concerning in this region:
+the only available hospital is located in Polygyros, presenting a lack of sufficient medial coverage for the
+wholeregion[4]. Besides,thetransportconditioninChalkidikimakesitevenmoredifficultforemergency
+medical treatment. News media across the region report frequently report about accidents, with long
+transport times of more than 90 minutes. The following picture shows the road connectivity, and city
+centers of the region.
+Figure 1: Map of Chalkidiki Road Access and Regional Centers (Source: charterayacht.gr
+The idea of this project is to deploy a fully functional medical air ambulance service in Chalkidiki,
+copyingthesuccessofsimilarserviceinAustralia(RFDS)andGermany(DRF).Theairambulancewould
+be a fully providing a full-time medical urgency coverage in the region by using helicopter as main trans-
+portation method (therefore HEMS). It is not established to replace local EMS assist, but an option for
+people in rural areas, and is totally free for them. The financing budget is planned to be fully donation
+based, and is estimated to start with a 5 years’ period support of the service. In the following sections,
+we will present our budget structure with a flow chart, and dig into the numbers for each possible cost.
+2
+
+===== PAGE 4 / 21 =====
+2 Description of HEMS Services
+2.1 Geographical requirements
+Northern Greece is geographically characterized by rugged terrain, remote villages and difficult road
+access. The only highway are in the area of greater Thessaloniki, and Kassandra. In the countryside
+the region runs on land roads, and even unpaved sand roads. Greece has 423 emergency departments.
+These include: the emergency departments of rural or urban health centres (303), regional hospitals and
+large hospitals throughout the country, of which 22 are in Athens and 98 are outside Athens. The region
+of Chalkidiki is organized with only one public community hospital in Polygyros, but smaller, public
+health centers in Kassandra, Agios Nikolaos (Sithonia), Ouranopoli (Athos), Nea Madytos (North-East
+Chalkidiki). ThemajorhospitalsarealllocatedintheareaofThessaloniki. Therearethepublichospitals
+Papageorgiou, Diabalkaniko, and the Thessaloniki General Hospitals Agios Dimitrios, and Agios Pavlos.
+Additionally there are several private hospitals in the city.
+The centralized health structure results in long distances for patient deliveries. During busy tourism
+season,thearrivaloffirstrespondersbyroadtransportisoftendelayedduetotrafficjams,intensetraffic
+or other road conditions. This leads to further delay in evacuations via road ambulance.
+2.2 Existing HEMS services
+Existing HEMS services in Chalkidiki are provided by Hellenic Airforce, and the Chalkidiki fire depart-
+ment covering the region. For this pourpose helicopters which are usually available for fire fighting can
+be re-equipped for medical urgency and dispatched upon command of central emergency dispatchers.
+Airbasedemergencyservicesareunfortunatelyrarelycommandedbydispatchers,norrequestedbylocal
+doctors. Becausethesamehelicoptersareusedformedicalevacuationandfirefighting,thereisaresource
+based conflict especially during summer time, when tourists inflate the region, and the risk of wildfires
+increases at the same time.
+As a consequence medical evacuations are often done with private cars, with trauma patients, or chil-
+dren driven to the hospitals of Thessaloniki (+130km from Sithonia). The local health centers are often
+avoided in emergencies due to the time factor. Due to the highly hierarchical organization, long chain of
+command and high costs HEMS is usually is not considered a choice by doctors and rarely advised for
+medical evacuations or first response. The barrier is to request HEMS services is too high.
+2.3 HEMS in the UK as example
+Considering all the geographical requirements for air ambulance services in Chalkidiki a coverage can
+be achieved with 2 helicopter aircraft and one HEMS airbase. Similar small scale setups have been
+sucessfully used for example in HEMS services in the UK.
+In the UK the locally organized HEMS services are integrated into the NHS (UK health system), the
+organizations are however organized as charities, mostly privately funded, donation based, or setup as
+PPP(PublicPrivatePartnerships). Table1givesanoverviewovertheHEMSinUKandtheirequipment.
+The Chalkidiki solutions targets a similar small scale setup with (a) 2 helicopters, (b) an air base (c) a
+flight crew of doctors and first responders (d) a ground crew of mechanics, and administrators.
+3
+
+===== PAGE 5 / 21 =====
+UK HEMS Name Aircraft Type
+East Anglian Air Ambulance 2 xH145, AW169
+Essex and Herts Air Ambulance AW169, AS365 N2
+Great North Air Ambulance AS365 N3+, AS365 N3
+Great Western Air Ambulance EC135
+Hampshire and Isle of Wight Air Ambulance H135
+Air Ambulance Kent Surrey Sussex 3 xAW169
+Lincolnshire and Nottinghamshire Air Ambulance AW169
+London’s Air Ambulance 2 xH135
+Magpas Air Ambulance AW109SP, H145
+Midlands Air Ambulance 2 xEC135
+North West Air Ambulance 3 xEC135
+Northern Ireland Air Ambulance 2 xAW109SP
+Scotland’s Charity Air Ambulance 2 xEC135, 2 xH145
+Scottish Air Ambulance 2 xKing Air 200C
+Thames Valley Air Ambulance EC135
+Wales Air Ambulance and Children’s Waand Children’s Wales Air Ambulance 5 xH145
+Wiltshire and Bath Air Ambulance Charity Bell 429
+Yorkshire Air Ambulance 2 xH145
+Table 1: Overview on small scale HEMS in UK with aircraft types
+Source: Wikipedia.org overview on UK HEMS
+2.4 HEMS Organization
+The HEMS is organized on a 24H cycle shift system (3x rotation shift), to provide a redundancy in
+difficult situations. The service uptime is designed to be available 365 days/year. Depending on the
+number of aircraft this requires a reasonable number of helicopter pilots, doctors, first responders, and
+mechanics to be employed or contracted by the HEMS.
+Helicoptermissionsmustfollowastricttriagesystem. Atriagecanbeunderstoodasthefirstassessment
+of the patient in emergency situation, categorizing the urgency, the type of casualty, and the available
+time to reach help. Triage will be implemented by local, resident doctors, first responders and health
+centersdirectlyatthespot,whocanevaluatethenecessity,andurgencyforroadtransportationvs. need
+for air evacuation.
+The HEMS is to be integrated into the public Greek emergency system, providing information and
+transparency about the missions, and allowing dispatchers call the HEMS. But the HEMS will remain
+independent so it can be called upon individual doctors command, and without waiting for dispatchers
+of public ambulance, emergency services. An organization of a supervisory medical board is setup,
+reviewing, controllingthequalityofthesedecisions, andprotectingthesystemintegrity, andefficientuse
+of resources. This HEMS is planned to remain completely privately organized for this reason.
+HEMSwillprimarilydeliverpatientstoprivatehospitals,andpublichospitalsintheregionofThessaloniki
+whichhavesufficientresources,andinterdisciplinarydoctorsfortreatmentoftraumapatients,considering
+different injuries, and timing needs of patients. A delivery of patients to regional hospital of Polygyros
+could also be considered if the flight-time to Thessaloniki is too long. The decision must be taken also
+be the local triage system.
+4
+
+===== PAGE 6 / 21 =====
+2.5 Selection of Aircraft Type
+Helicopter Type Cost new Cost used
+Bell 407 €4,500,000 €1,100,000 - €4,100,000
+Airbus H135 €4,700,000 €2,750,000 - €4,200,000
+Leonardo AW 109 €6,000,000 €3,850,000 - €6,000,000
+Bell 429 €7,300,000 €4,410,000 - €5,700,000
+Leonardo AW 169 €7,400,000 €3,850,000 - €6,510,000
+MD902 Explorer €7,500,000 €2,500,000 - €4,600,000
+Sikorsky S-76 €7,500,000 €2,200,000 -€5,000,000
+Airbus H145 €8,500,000 €3,500,000 - €4,900,000
+Table 2: Overview on Aircraft Types - approximate prices estimated based upon company information
+and with help of ChatGPT/AI
+ThekeyelementofHEMSairambulanceisthetypeofaircraftusedformedicalevacuations. Thetypeof
+aircraftdeterminesthemaximumloadofpassengers,ofequipment,therange,andthemaintenancecosts.
+During the selection of aircraft the mountainous character of the region, narrow beach coves, forests, or
+rocky mountain ranges also have to be taken into account. Smaller, and more maneuverable aircraft will
+provide better flight characteristics, and enable the pilots to land in even difficult locations.
+Like many other HEMS across Europe the German HEMS Deutsche Luftrettung (DRF), the Swiss Air-
+Rescue (Rega), or the Norwegian Air Ambulance, all use Airbus H135, and H145 aircraft with medivac
+modifications. This type of aircraft is dominant in Europe and used in many HEMS services. The
+CornwallAirambulancecharity,ortheAirAmbulanceKentSurreySussexoperateanLeonardoAW169,
+which seems more appropriate in island operations. The Irish Air Corps uses AW139 helicopter.
+Using company websites, and AI-tools we were able to develop an overview of helicopters already used
+in HEMS services worldwide. While the prices for new aircraft were relatively easy to obtain, the prices
+for used helicopters show a high variation. Table 2 shows an overview over the available aircraft types
+in HEMS and their associated costs. During our further discussions we will focus on Airbus H145, the
+prime standard in European HEMS.
+2.6 Base and headquarters
+Figure 2: Operation radius of HEMS and location finder of airbase
+5
+
+===== PAGE 7 / 21 =====
+Figure 3: Wiltshire Air Ambulance Base designed by CMS Group Architects (Source: https://cms-
+group.co/project/wiltshire-air-ambulance/
+The HEMS airbase should be locate a small/medium airfield with permission to run aircraft operations.
+Further that HEMS airbase should be located in central Chalkidiki with equally long flight times to
+populationcentersoftheregion. Secondlytheairbaselocationshouldallowreasonableflighttimesback
+tothemainhospitalsoftheregioninThessalonikiwithoutrefueling. Thereisatleastonesmallerairfield
+in Nea Moudania, which is suitable for operations as HEMS airbase, and which holds air transportation
+infrastructure available.
+The airbase itself should consist of an administration building, with crew quarters, an aircraft hangar,
+andtheairfielditself. Seeforexamplefigure3withaphotooftheWiltshireHEMSairbase,intheUnited
+Kingdom.
+6
+
+===== PAGE 8 / 21 =====
+3 Description of budget structure
+3.1 Overview
+Before we build the budget structure, we took the example of accounting’s work. We have divided the
+wholebudgetinto3kindsofcostdependingonitsnatureandfrequency: Capitalexpenditure(CAPEX),
+fixed operating expenses (Fixed OPEX) and variable operating expenses (Variable OPEX).
+3.2 Capital Expenses
+The CAPEX contains all cost for properties such as helicopter, real estates, etc. Instead of renting, we
+estimate a capable budget to purchase all the necessary properties because we want the support and
+donors to be confident on our organization. These investments are considered as a one-off payment at
+the very beginning of the HEMS operation. Therefore, the CAPEX contains following parts:
+• The cost of buying the Airbus helicopter type H145. This helicopter type is widely used by RFDS,
+RDF other HEMS Services around the world. A medical version is available. We continue to use
+the same type of helicopter in our own service.
+• Thecostofbuyingrealestates, includingthepurchaseoflandandnecessarybuildingsuchasshed,
+office, dormitory and warehouse. These base installations are necessary for parking the helicopter
+and guaranteeing a basic living and working environment for the employees.
+• Thecostofcommunicationequipmentdeployment. Basically,weconsidertheinternetandsatellite
+phones as the main communication equipment to be deployed in the base and helicopter.
+• The reserve is designed to keep a certain amount of cash for unexpected cost. Initially, we catego-
+rized the operating contingency and the cost for helicopter’s overhaul or component replacement.
+3.3 Operating Expenses
+Unlike the CAPEX, the OPEX are considered as operating cost, which means the need for maintaining
+a normal function of the service. The OPEX can be categorized to fixed OPEX and variable OPEX
+according to the nature of the cost. Fixed OPEX is considered to be static that the operations won’t
+influence the amount. Therefore we classified the cost for property insurance and the salary as fixed
+OPEX. Contrarily, variable OPEX contains the costs that might be influence by external factors. The
+variable OPEX are categorized as following:
+• The direct operating cost of the helicopter. Here the cost would get rid of maintenance and salary
+because these two parts are calculated in other categories. As a result the fuel would be the main
+factor to influence this amount.
+• Themaintenancerepresentthedailymaintenanceofthehelicopter,itdependsontheflyingsituation
+of helicopter and should not contain the cost of huge replacement or large-scale repair, since these
+parts are already included in reserve.
+• The cost for publicity stands for the cost where we need it to inform people about our service. It
+may contains internet publicity, physical advertisement and others, thus the amount may differs
+from one period to another.
+• The cost for purchasing medicament and other possible consumable. This amount depends on the
+number of operation, the type of medical urgency, and many other possible factors.
+To standardize the calculation for OPEX, all the amounts above should be annualized. Once we have
+fulfilled the cost for CAPEX, this part of cost won’t appear again in the following years. If we want to
+cover a five years’ operation, the total amount should be calculated with 1 times of CAPEX and 5 times
+of OPEX, since OPEX is continuously expanses during the five years. Additionally, we have to estimate
+the number of operation and the time for a single operation, with the purpose of presenting the exact
+cost of each operation or flying minute to the public. We would take DRF as an example, and make
+a proportion depends on the geographic surface and population. To have a clear view on the budget
+structure, the Figure 1 on the next page would help.
+7
+
+===== PAGE 9 / 21 =====
+Figure 4: Budget flow
+8
+
+===== PAGE 10 / 21 =====
+4 Presentation of estimations
+4.1 Overview
+In this section, we will present our estimation with exact number for each cost line, and the calculation
+method for it. We would also take the example of DRF or RFDS for some unavailable information and
+make a proportion to our own service.
+4.2 CAPEX - One time costs
+• Helicopter: The cost of acquiring a new Airbus H145 without any customization is approximately
+€7 million [5]. To equip it for medical use, we must add around €1.5 million for customization[6].
+We are also considering purchasing a second-hand helicopter. Such helicopters are occasionally
+available through auctions, and immediately avaible. The delivery time for a new aircraft can take
+between 12 to 18 months. However, second-hand helicopters still require customization. Assuming
+a shorter delivery time of around 7 months[7], and a purchase price ranging from €3.5 million
+to €4.9 million[8], the average total cost—including customization—would be approximately €5.7
+million.
+For the sake of reliability and trust, we have chosen to base our budget on the acquisition of two
+newAirbusH145helicopters, fullycustomizedformedicaluse, atanestimatedcostof€8.5million
+each, for a total of €17 million.
+• Hangar: To estimate the size of the hangar we need, we refer to the dimensions of the Airbus
+H145[9]. The helicopter is approximately 13.5 meters long, with a rotor diameter of about 11
+meters. Since we plan to house two helicopters, the total length required is around 22 meters.
+Allowing for space between the helicopters, the hangar length should be about 30 meters on one
+side.
+On the other side, considering the helicopter length of 13.5 meters and the need for repair space
+and storage for tools used by mechanics, we estimate the width to be around 30 meters as well.
+Therefore, the hangar area will be approximately 900 m².
+Constructioncostsrangefrom€600to€900persquaremeter[10]. Sincewewantapremiumhangar
+to ensure protection and security, we estimate the hangar cost at about €810,000.
+• Warehouse: Storing medical equipment and consumables is a major concern, as we must ensure
+that everything remains in good condition, is stored efficiently, and stays up to date—since it is
+ultimately about saving lives [11]. We require a premium warehouse that can maintain proper
+storage conditions and handle sensitive materials. As we are storing equipment for only two heli-
+copters, a medium-sized warehouse of around 500 m² is a good compromise. Considering that the
+cost of constructing a premium warehouse is around 1,700 USD/m² [12], the total cost would be
+approximately 850,000 USD, which is about €720,000.
+• Office+Dormitory: Asitisimportanttohaveofficespacethatallowseveryonetoworkinasafeand
+quiet environment, as well as a place to sleep and rest—since this is a service operating 24/7—we
+assume that half of staff members (around 7 people) will need to stay on-site. If we allocate 15 m²
+per person to cover both office and sleeping space, that totals 210 m². Adding 40 m² for a lunch
+area and 50 m² for a communal space brings us to approximately 300 m². To ensure comfort and
+future flexibility, we round up to 350 m². To avoid space constraints, we can consider a building
+with 2 or 3 floors, which allows us to maximize usable surface area. Given that the average cost
+for ”high-end construction” is around €2,250 per m²[13], the total cost for 700 m² (across multiple
+floors) would be approximately €1,575,000 in construction fees.
+• Internet: An internet network is a complex system. Below, we provide a non-exhaustive list of the
+elements required to estimate the total cost[14]. As our source gives the prices in US dollars, we
+will first calculate the total in dollars and then convert it to euros at the end.
+We need:
+– A router to ensure our network is connected to the outside world. A professional-grade router
+costs around $350, but to be safe, let’s budget $500.
+9
+
+===== PAGE 11 / 21 =====
+– To ensure a good connection between all devices in our service, we estimate the need for 3
+switches—oneforeachzone: thehangar,thewarehouse,andtheoffice/dormitory. Eachswitch
+costsabout$100,totaling$300. Tobecautious,let’sbudget$500incaseweforgotsomething.
+– For network protection, we will need a hardware firewall, which costs around $400, and a
+software firewall, which costs $300 per user. With 13 employees, we will budget for 20 users
+to accommodate future growth. This brings the total firewall cost to approximately $6,000.
+– We will also need a server to store data and ensure performance. A high-end server can cost
+up to $3,000.
+– Regarding cabling, fiber optic cables are known for their performance and durability. For 600
+meters, the cost is approximately $6,000.
+– Now that we have the core devices, we also need Wi-Fi hardware to connect everything wire-
+lessly. This is estimated at $150.
+– Based on the article, installation costs could reach up to $6,000 in the worst-case scenario.
+When we total everything, the estimated cost is around $22,500. Converted to euros, this is
+approximately €20,000.
+• Satellite phone: according to our research, DRF equips ISAT-100 terminal from SkyTrac com-
+pany[15], so we assume the same equipment for our budget. From the secondary market estima-
+tion[16], the cost for one device is 3990 dollars, 2970 euros in equivalent. This device should be
+deployed on both helicopter and on in the base, the total cost is estimated as 8910 euros for 3
+ISAT-100 terminals.
+• Ground: to estimate the cost of purchasing land, we have to estimate the necessary surface of our
+base and the price of land in Chalkidiki. According to the statistic[17], the average price of land
+is €123.4/square meter. The sum of all building surface is 1650m2. However, we should estimate
+a larger surface to hold this surface in a real situation. As a result, we estimate the minimum of
+necessary land surface to be 2000m2, which gives a cost of €246,800.
+• Operating contingency: this amount is designed according to a general NGO, which should be a 3
+to 6 months’ OPEX of the budget[18]. As a result, we calculate the operating contingency with a
+higher level of reserve in case of unexpected cost, the amount is calculated as one half of OPEX.
+• Overhaul/replacement: from the report of DRF[19] , we found the accounting for DRF which
+contains the cost for purchasing material, which is declared as €13.295.194.63 (for 40 helicopters).
+With the proportion of helicopter number, we set our cost to be the amount times the proportion
+on helicopter number, which comes out at €332,380 per helicopter and €664,760 for 2 helicopters.
+10
+
+===== PAGE 12 / 21 =====
+Helicopter Airbus HE145 (x2) €17,000,000
+Ground equipment Hangar €810,000
+Warehouse €720,000
+Dormitory + Office €1,575,000
+Communication equipment Internet €20,000
+Satellite phone (x3) €8,910
+Ground €203,610
+Reserve Operating contingency €1,413,998
+Overhaul/replacement €664,760
+Total €22,416,277
+Table 3: Option 1 - Initial investments using 2 new Airbus HE145 - CAPEX
+Helicopter Airbus HE145 (x1) €8,500,000
+Ground equipment Hangar €810,000
+Warehouse €720,000
+Dormitory + Office €1,575,000
+Communication equipment Internet €20,000
+Satellite phone (x3) €8,910
+Ground €203,610
+Reserve Operating contingency €706,999
+Overhaul/replacement €332,380
+Total €12,876,899
+Table 4: Option 2 - Initial investments using 1 new Airbus HE145 - CAPEX
+Helicopter Airbus HE145 (x2) used €9,800,000
+Ground equipment Hangar €810,000
+Warehouse €720,000
+Dormitory + Office €1,575,000
+Communication equipment Internet €20,000
+Satellite phone (x3) €8,910
+Ground €203,610
+Reserve Operating contingency €1,413,998
+Overhaul/replacement €664,760
+Total €15,216,278
+Table 5: Option 3 - Initial investments using 2 used Airbus HE145 - CAPEX
+Helicopter Airbus HE145 (x1) used €4,900,000
+Ground equipment Hangar €810,000
+Warehouse €720,000
+Dormitory + Office €1,575,000
+Communication equipment Internet €20,000
+Satellite phone (x3) €8,910
+Ground €203,610
+Reserve Operating contingency €706,999
+Overhaul/replacement €332,380
+Total €9,276,899
+Table 6: Option 4 - Initial investments using 1 used Airbus HE145 - CAPEX
+11
+
+===== PAGE 13 / 21 =====
+4.3 Fixed OPEX per year
+• Insurance: For real estate, as we could not find precise figures for property insurance in Greece, we
+discussedthematterwithanativeresident. Fromthatconversation, weunderstoodthatinsurance
+foratypicalhousecostslessthan€1.000peryear. Weorientonthisinsurancepolicieseventhough
+our property commercial oriented.
+• Insurance for helicopter: Insurance companies generally do not disclose how they evaluate the
+insurance cost of an asset. If you want an estimated price range, you need to run a simulation
+by providing specific details about the aircraft—which, in this case, we do not have. However, we
+found an aviation company that provides an example of helicopter insurance [20]. Their example
+involvesaRobinsonR66,ahelicopterthatissmallerandlessexpensivethantheH145. Theannual
+insurance cost for the Robinson R66 is approximately €25,750. Since the H145 is larger, more
+expensive, and used for critical interventions, we can reasonably estimate its insurance cost to be
+about twice as much. Therefore, we can consider an annual insurance cost of €100,000 for both
+helicopters combined.
+• Salary: for all salaries, we estimate on french statistics, which are higher than Greece. A higher
+salary makes people willing to join us. The amount available on the website are ”salaire brut”, it
+needed to add around 40% [21] to the amount to calculate the cost of employer.
+– Salary for pilots: in France, the cost for employer to hire an experienced helicopter pilot can
+reach€109,900onaverageperyear[22]. Assuminganaboveaveragepaymentorientedonthe
+maximum we would hire 2 helicopter pilot to guarantee a permanent functionality of the site,
+so the estimation for pilot is set to €307,720.
+– Salary for doctors: we suppose to hire 3 doctors to keep a 24h running of the service. In
+the statistic[23], the doctor’s salary grows along with his professional experience. We take
+a median of among all the scales, which is €6,372.14/month. The total cost for doctor is
+estimated to €318,888 for 3 doctors.
+– Salaryforresponders: weestimate4responders. Thenumberofrespondersiscapabletocover
+at least 2 persons per helicopter. The average salary for responder is €44,900 [24], and the
+total cost is estimated to be around €251,440.
+– Salary for mechanics: we estimated to keep 3 mechanics for daily helicopter maintenance and
+examination. The average salary in France is around €65,358/year [25]. Therefore, the total
+cost is €274,504.
+– Salaryforadministration: theaveragesalaryforadministrationpostis€35,000,andthetotal
+cost is calculated to be €49,000/year.
+Insurance Real Estate €1,000
+Helicopter €100,000
+Salaries Helicopter Pilots (x2) €307,720
+Doctors (x3) €318,888
+First Responders (x4) €251,440
+Mechanics (x3) €274,504
+Administration (x1) €49,000
+Total €1,302,552
+Table 7: Option 1 and 3 - Fixed operating expenses per year for 2 helicopters
+Insurance Real Estate €1,000
+Helicopter €50,000
+Salaries Helicopter Pilots (x2) €307,720
+Doctors (x2) €212,592
+First Responders (x2) €125,720
+Mechanics (x2) €183,002,66
+Administration (x1) €49,000
+Total €929,034,66
+Table 8: Option 2 and 4 - Fixed operating expenses per year for 1 helicopter
+12
+
+===== PAGE 14 / 21 =====
+4.4 Variable OPEX per year
+• Direct operating cost: the estimated direct operation cost(DOC) has been given as US-Dollar
+1,210/perhourbyair.one[26],equivalentsto€1045,44basedupontoday’sexchangerate. However,
+this DOC contains all applicable expenditures required to operate and maintain a building over its
+full life[27]. In our case, we need to take the pilot salary off this DOC since this amount is already
+calculated elsewhere. The flying hour is estimated to 273.75 hours per year(we will explain this
+calculation later), therefore the pilot salary per flying hour is calculated as €210. This gives us a
+resultof€835.44perflyinghour. For273.75flyinghoursthisamountsto€228,701.5perhelicopter.
+The total direct operating cost is then estimated at €457,403 per year for 2 HE145 helicopters.
+• Publicity: according to an official statistic of DRF[26], the total cost for publicity of DRF on 2023
+is €179,0000. We estimate our publicity fees on the proportion of organization size, which is based
+on the number of site of DRF. According to the official article[27], DRF has 31 sites all around
+Germany. We suppose our organization size to be 1/31 of DRF’s, and the result is €5,774,19.
+• Medicine: We assume that our ambulances are fully equipped with all the basic necessities, includ-
+ing single-use medical supplies like e.g., infusion sets, gloves, syringes. An air ambulance service
+may require specific medications that we cannot fully anticipate. Therefore, we allocate €100 per
+intervention to cover the cost of such medications, which we consider a fair estimate. With ap-
+proximately 1,095 interventions (this number will be explained later), this amounts to €109,500
+allocated for medication in our budget.
+• MedicalEquipment: Therearethreetypesofambulances(A,B,andC).Intheworst-casescenario,
+type C is used, as it is equipped to provide care for the most serious injuries and allows for the
+monitoringofcriticalpatientsuntilarrivalatthehospital. BasedonthelistprovidedbytheFrench
+regulation “Arrˆet´e du 12 d´ecembre 2017,”[28] which specifies the medical equipment required for
+ambulancetypesA,B,andC,weevaluatedthecostofeachitemtoestablishapricerange. Finally
+we decided to choose the list of all the equipment that we should have in an ambulance of type
+C (the one for big emergencies and capable of dealing with all situations). We put the worst-case
+scenario, where all materials are being used in one intervention, and multiplied this by the number
+of interventions per year.
+Essential medical equipment in type C contains additional monitoring machines and intervention
+kits for specific situations, the total cost is estimated at around €40,000 per helicopter. However,
+since an air ambulance may be more extensively equipped, we add an additional €10,000 to cover
+any extra devices or tools. The total cost is €50.000 per helicopter. We include this equipment
+in the capex per year budget so that we can replace used kits or any broken devices, ensuring
+maximum safety for the patients.
+• Maintenance: initially, we intended to find the exact maintenance cost for H145 but we failed.
+Every aerial calculation available online bases on the DOC, so we included this cost line in DOC.
+13
+
+===== PAGE 15 / 21 =====
+Direct operating cost (2 Helicopters) €457,403
+Publicity cost €5,774.19
+Medical treatment (1,095 interventions) Medicine €109,500
+Medical Equipment €100.000
+Maintenance included in DOC
+Total €672,677.19
+Table 9: Option 1 and 3 - Estimation of Variable OPEX per year - For 2 helicopters
+Direct operating cost (1 Helicopter) €228,701.5
+Publicity cost €5,774.19
+Medical treatment (1,095 interventions) Medicine €109,500
+Medical Equipment €50.000
+Maintenance included in DOC
+Total €393,975.69
+Table 10: Option 2 and 4 - Estimation of Variable OPEX per year - For 1 helicopter
+4.5 Estimation of flying hours
+4.5.1 Interventions for local population
+In this section, we will make a more detailed estimation on the cost each action or flying hour. To
+estimate the possible intervention number of our own service, we would compare the population density
+of Germany and Chalidiki, then make a proportion of them. Chalkidiki possess 2,918 square kilome-
+ters’ ground and has a population of 105,908[3], the population density is calculated with the division of
+population by surface, which gives a result of 36.29 persons per square kilometers. In Germany’s case,
+it has a population of 84,000,000 in an area of 357,596 square kilometers[29], which gives a result of
+234.90personspersquarekilometers,farbiggerthanChalkidiki. Figure5showthestatisticoftheaction
+number of each DRF site in 2023.
+Figure 5: Statistic DRF
+Knowing that DRF has published its rescue situation for 3 years, which gives an average number of
+37,932 actions [30]. As a result, based on the proportion of population density, we estimate our action
+14
+
+===== PAGE 16 / 21 =====
+numberperyearisaround5,862. However,thisnumberisfarmorebigthananysiteofDRF,sowetried
+to calculate the action number on the proportion of population and surface, separately. The result gives
+309 actions on the proportion of surface, and 48 actions on the proportion of population for Chalkidiki.
+This estimate seems reasonable regarding the relatively low population of residents in the region.
+4.5.2 Adjustments for tourism season
+Each year the tourism season begins at May and ends at the beginning of October and greet around
+1,000,000 arrivals[31]. This great amount is surely out of our estimation and the OPEX is expected to
+grow during the tourism season.Figure 6 shows a statistic on how tourist number changes in a year[32].
+Figure 6: Tourist number in month
+We used ChatGPT to estimate the influence of tourism season on the region. The result was given
+as 410,000 average daily visitors from June to August. Thus, the total population in this period can
+be calculated as around 516,000, which is around 487% of local population. Suppose that the cost is
+positivelyproportiontopopulation,thevariableOPEXandactionnumbershouldriseinthese3months.
+The question is how much, and how many interventions per year would be reasonable.
+To have a base for estimation we then interviewed a first responder in Paris, were informed that they
+usually have 1 to 3 urgent missions per day. This seems equivalent to the rise of tourism we observed.
+We assumed that everyday we have 1 action at least, and we should cover more action numbers when
+thereisnaturalcatastrophe. Considering3actionnumbersperday, ourestimateshouldbearound1,095
+return flights (actions) per year.
+4.5.3 Calculating flying hours
+Based upon the 1,095 interventions per year, we decided to estimate the flying hour based on the action
+number and the surface of Chalkidiki. We suppose the surface of Chalkidiki as a circle and we calculate
+the diameter of the circle, which is the maximum distance for one outbound and return. The diameter
+is around 61 kilometers, divided by the speed of H145, which is 241 km/h[9], we obtain the flying time
+for each action is roughly 0.25 hours, equals to 15.2 minutes. For 1,095 interventions we estimate a total
+operating hours of 273,75h per year.
+Action number 1,095
+Estimated Operating Hour 273.75h
+Table 11: Estimation of actions and operating hours
+15
+
+===== PAGE 17 / 21 =====
+4.5.4 Developing 3 year budget plan
+The CAPEX is expected to be the organization’s initial investment, and only appears in the first year’s
+cost. This cost is highly dependent on the price of aircraft, and investment into the base. Until now we
+calculated the CAPEX for the most expensive option with Airbus HE145 (new/used), and an optimal
+base. There are however cheaper alternative aircraft like Bell 407 or Airbus H135, and also cheaper
+ground installations. All of these parameters are too variable to be used in a reliable calculation.
+InsteadoffixingtheCAPEXwithapredeterminedaircraft,andbaselocationweareassumingapotential
+fundraising target of €10,000,000.00 to €15.000.000 to cover a one helicopter or 2 helicopter solutions.
+Depending on OPEX we then calculate the remaining budget available to cover the CAPEX.
+Table 12 and table 13 show that with a fundraising of €10,000,000 there is only €4.074.312,46 available
+fora2helicoptersolution, and€6.030.968,95availablefor1helicoptersolution. Inconclusiononlythe1
+helicoptersolutionisfeasiblewiththatbudget,ifthecostsoftheaircraftandthegroundinstallationcan
+belowered. Table14andtable15showthatwitha€15,000,000fundraisingthereisalready€9.074.312,46
+or€11.030.968,95availabletocovertheCAPEX.Thismeansonlythe1helicoptersolutionispossiblewith
+1 HE 145, while the 2 helicopter solution will again require to work with used helicopters at significantly
+lower prices.
+Assuming fundraising €10,000,000.00
+OPEX - fixed (year) €1.302.551,99
+OPEX - variable (year) €672.677,19
+Total per 1 ye €1.975.229,18
+Total for 3 years €5.925.687,54
+Available for CAPEX (2xHE 145) €4.074.312,46
+Table 12: Estimated total budget for 2 HE145 in 3 years on a €10,000,000 fundraising
+Available budget €10,000,000.00
+OPEX - fixed (year) €929,034,66
+OPEX - variable (year) €393,975.69
+Total per 1 ye €1.323.010,35
+Total for 3 years €3.969.031,05
+Available for CAPEX (1xHE 145) €6.030.968,95
+Table 13: Estimated total budget for 1 HE145 in 3 years on a €10,000,000 fundraising
+Assuming fundraising €15,000,000.00
+OPEX - fixed (year) €1.302.551,99
+OPEX - variable (year) €672.677,19
+Total per 1 ye €1.975.229,18
+Total for 3 years €5.925.687,54
+Available for CAPEX (2xHE 145) €9.074.312,46
+Table 14: Estimated total budget for 2 HE145 in 3 years €15,000,000 fundraising
+Available budget €15,000,000.00
+OPEX - fixed (year) €929,034,66
+OPEX - variable (year) €393,975.69
+Total per 1 ye €1.323.010,35
+Total for 3 years €3.969.031,05
+Available for CAPEX (1xHE 145) €11.030.968,95
+Table 15: Estimated total budget for 1 HE145 in 3 years on a €15,000,000 fundraising
+16
+
+===== PAGE 18 / 21 =====
+5 Financing concepts
+5.1 Donations
+After analyzing the budget and fundraising needs the group revisited the existing organization and fi-
+nancing of European HEMS. Since public funding is not relevant the only source of income must be
+donation based, which requires a registration as a non-profit community charity. This is consistent with
+the organization of the German HEMS carrier DRF e.V., or the numerous British HEMS organized as
+charities.
+When reviewing the funding needs it becomes clear that the fundraising of CAPEX and OPEX must
+be seperated: The CAPEX requires a high initial investment for acquisition of aircraft, such invest-
+ment will only be possible with fundraising at major donors. The operating expenses (variable/fixed)
+are systematically lower compared to that. They are €1.975.229,18/year for a 2 helicopter solution or
+€1.323.010,35/year for a 1 helicopter solution. This means the regular costs for maintaining the HEMS
+can be covered by small donations, and fundraising among the general population and tourist visitors
+realistically.
+ThestrategyandmarketingofdonationscanbeorientedonsimilarcharityorganizationslikeRFDSorthe
+German DZRS (German Association for Sea Rescue). Such activity usually requires regional marketing,
+and collection of donations at touristic centres.
+5.2 Alternative forms of financing
+As an innovative way to finance this project we also decide to look at NFTs Non Fungible Token, Non-
+Fungible means it is unique and it can’t be exchange with an other identical like a painting and Token is
+numericaltokenthatexistontheblockchain. Theblockchainislikeabignotebookofnumericalaccount,
+share with other computer it can’t be modified unless everyone agree to do it.
+The first step in the creation of NFTs is to create a digital visual like image, video, audio, we choose
+an illustration. Next we have to transform it in NFT, this NFT is like a digital ownership certificate,
+after that it can be sell, keep or given to someone.
+Figure 7: Illustration NFT
+ThepositivepointsofNFTsarethelowcostofcreationandsalefees,thetransparencyoftransaction
+because the blockchain save all the transactions so it ensure the trust of people and it is possible to show
+publiclythetransfersoffundstothecausessupported(FlyingDoctorsService). TheNFTsmarketisstill
+young and in development especially for impactful projects, if the project is well-managed, it can gain
+visibility year after year.
+ThenegativepointsofNFTsaremainlybecauseofthevolatilityofthemarket,thesellscanfluctuate
+dependingontrendsorcurrentevents,cryptocurrenciescanloosevaluewichmeansthetotalamountwill
+be less than expected. For a buyer it can be complicated to understand concept such the blockachain,
+17
+
+===== PAGE 19 / 21 =====
+how wallets works or to manage NFT platform. Unfortunately a lot of project of this type already exist
+and we have to stand out to gain visibility.
+Figure 8: Illustration NFT
+6 Conclusion
+In this document we built an overall budget structure for an HEMS based flying doctor service in
+Chalkidiki. We categorized the cost as CAPEX, fixed OPEX and variable OPEX based on its nature.
+The available CAPEX can be calculated depending on type of aircraft and ground operations, which are
+one time investments.
+The fixed OPEX and variable OPEX represent yearly operating costs for the HEMS. The OPEX is also
+expected to fluctuate depending on the operations, number of flights, depreciation and usage of aircraft,
+and fluctuation of staff. In addition to yearly operating costs, we tried to estimated the influence of
+tourism during summertime, which increases the population significantly.
+Our research, and dilligence of the matter shows that a HEMS in Chalkidiki is indeed financially feasible
+in form of a community charity organization. The type of aircraft should be cheaper than HE145, and
+size of ground operations should be minized to ensure operability. If these guidelines are followed even a
+2 helicopter solution could be possible.
+References
+[1] Wiki editor. Royal Flying Doctor Service. 2025-05-25. url: https://en.wikipedia.org/wiki/
+Royal_Flying_Doctor_Service.
+[2] Wiki editor. DRF Luftrettung. 2025-04-28. url: https://en.wikipedia.org/wiki/DRF_
+Luftrettung.
+[3] Wiki editor. Chalkidiki. 2025-03-14. url: https://en.wikipedia.org/wiki/Chalkidiki.
+[4] Wiki editor. List of hospitals in Greece. 2025-04-25. url: https://en.wikipedia.org/wiki/
+List_of_hospitals_in_Greece.
+[5] Wiki editor. Wiki editor. 2025. url: https://fr.wikipedia.org/wiki/Airbus_Helicopters_
+H145.
+18
+
+===== PAGE 20 / 21 =====
+[6] Airbus. Airbus Helicopters Handover First H145 for Midlands Air Ambulance Charity. 2017. url:
+https://www.airbus.com/en/newsroom/press-releases/2017-10-airbus-helicopters-
+handover-first-h145-for-midlands-air-ambulance.
+[7] Andr´e Allard. Un Airbus H-145 usag´e pour la SQ. 2020. url: https://www.lesailesduquebec.
+com/un-airbus-h-145-usage-pour-la-sq.
+[8] Encheres immobilieres. HE´LICOPTE`RE Type AIRBUS H145 `a CANNES LA BOCCA (06). 2025.
+url: https://encheresimmobilieres.fr/ventes/7273-helicoptere-type-airbus-h145-a-
+cannes-la-bocca-06.
+[9] Airbus. Technical description. 2025. url: https://www.airbus.com/en/products-services/
+helicopters/civil-helicopters/h145/h145-technical-information.
+[10] Build Greece. Construction Cost. 2020. url: https://buildgreece.gr/construction-costs-
+industrial.
+[11] 3rd PARTNER. Guide to storing medical supplies warehouses. 2023. url: https://3rd-partner.
+com/en/guide-to-storing-medical-supplies-in-warehouses/s.
+[12] Almanzo Boakes. What does a commercial or industrial building cost per m2 in 2025? 2022. url:
+https://attika.co.nz/articles/cost-of-a-commercial-building-per-m2.
+[13] INCONDE Team. The Real Residential Construction Cost in Crete, Greece. 2024. url: https:
+//inconde.com/real-residential-construction-cost-in-crete/.
+[14] Charles Higelin. How Much Does It Cost To Install WiFi in A Business? 2023. url: https:
+//theispfamily.com/internet-guide/how-much-does-it-cost-to-install-wifi-in-a-
+business/.
+[15] BusinessAirNews.SkyTracwinsDRFsatcomcontract.2006-03-31.url:https://www.businessairnews.
+com/mag_story.html?ident=8005.
+[16] PartBase.com. ISAT-100. 2025. url: https://www.aberdeenheli.com/product/sky-trac-
+isat-100-unit.
+[17] spiti24.gr. Land for sale in Chalkidiki. 2025. url: https://www.spiti24.gr/en/for-sale/land-
+farms/chalkidiki.
+[18] Learning candid. How much should my nonprofit have in its operating reserve? 2024. url: https:
+//learning.candid.org/resources/knowledge-base/operating-reserves.
+[19] DRF Stiftung Luftrettung gemeinnu¨tzige AG Filderstadt. Tech. rep. 2023-12-31.
+[20] SunsetAviationInsurance.RobisinHelicopterInsurance.url:https://sunsetais.com/helicopters/
+robinson/.
+[21] L-Expert-Comptable.Montant et calcul des charges patronales (2025).2025.url:https://www.l-
+expert-comptable.com/a/532287-montant-et-calcul-des-charges-patronales.html.
+[22] Hellowork.Salaire Pilote h´elicopt`ere.2025.url:https://www.hellowork.com/fr-fr/salaires/
+pilote-d-helicoptere.html.
+[23] Emploi collectivites. Salaire praticien hospitalier ( m´edecin, chirurgien, psychiatre, sp´ecialiste, bi-
+ologiste, pharmacien, odontologiste ) -ph. 2025. url: https://www.emploi-collectivites.fr/
+grille-indiciaire-hospitaliere-praticien-hospitalier-medecin-chirurgien-psychiatre-
+specialiste-biologiste-ph/6/6195.html.
+[24] Economic research insitute. Paramedic Salary in Paris, France. 2025. url: https://www.erieri.
+com/salary/job/paramedic/france/paris.
+[25] Salary Expert. Helicopter Mechanic. 2025. url: https://www.salaryexpert.com/salary/job/
+helicopter-mechanic/france.
+[26] DRF.Gesamtausgaben 2023.2023.url:https://www.foerderverein-drf-luftrettung.de/hs-
+fs/hubfs/DRF_LUFTRETTUNG_Jahresbericht_2023_Digital_Gesamtausgaben_Neu_2.png?
+name=DRF_LUFTRETTUNG_Jahresbericht_2023_Digital_Gesamtausgaben_Neu_2.png&width=
+1900.
+[27] DRF.ImNotfallstetsinIhrerN¨ahe.2025.url:https://www.drf-luftrettung.de/luftrettung/
+luftrettungsstationen.
+19
+
+===== PAGE 21 / 21 =====
+[28] R´epublique Fran¸caise. Arrˆet´e du 12 d´ecembre 2017 fixant les caract´eristiques et les installations
+mat´eriellesexig´eespourlesv´ehiculesaffect´esauxtransportssanitairesterrestres.2017.url:https:
+//www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000036197985.
+[29] Wiki editor. Germany. 2025. url: https://en.wikipedia.org/wiki/Germany.
+[30] DRF. Tag und Nacht im Einsatz fu¨r Menschenleben. 2025. url: https://www.foerderverein-
+drf-luftrettung.de/jahresbericht-2023/einsatzzahlen.
+[31] Hellenic Statistical Authority. TABLE 3: Arrivals in hotels, similar establishments and camping,
+by region and prefecture. 2018. url: https://www.statistics.gr/en/statistics?_documents_
+WAR_publicationsportlet_INSTANCE_VBZOni0vs5VJ_documentID=483834&_documents_WAR_
+publicationsportlet_INSTANCE_VBZOni0vs5VJ_javax.faces.resource=document&_documents_
+WAR_publicationsportlet_INSTANCE_VBZOni0vs5VJ_ln=downloadResources&_documents_
+WAR_publicationsportlet_INSTANCE_VBZOni0vs5VJ_locale=en&p_p_cacheability=cacheLevelPage&
+p_p_col_count=4&p_p_col_id=column-2&p_p_col_pos=2&p_p_id=documents_WAR_
+publicationsportlet_INSTANCE_VBZOni0vs5VJ&p_p_lifecycle=2.
+[32] Pandavert. HALKIDIKI: AN EXTENSIVE DESTINATION ANALYSIS. 2025. url: https://
+www.panadvert.com/expert-advice/halkidiki-an-extensive-destination-analysis.
+20

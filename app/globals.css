@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@theme {
+  /* Greek flag blues + white */
+  --color-navy: #06263f;
+  --color-navy-soft: #0b3556;
+  --color-navy-line: #24506f;
+  --color-blue: #0b5ca8;
+  --color-blue-deep: #07467f;
+  --color-blue-bright: #1683d8;
+  --color-paper: #ffffff;
+  --color-tint: #eef4fa;
+  --color-tint-2: #dcebf7;
+  --color-sand: #f7f4ee;
+  --color-muted: #4f6479;
+  --color-line: rgb(6 38 63 / 0.13);
+  --color-line-strong: rgb(6 38 63 / 0.22);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+  --font-serif: var(--font-newsreader), ui-serif, Georgia, Cambria, serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, "SFMono-Regular", monospace;
+
+  --text-display: clamp(2.9rem, 6.2vw, 5.2rem);
+  --text-display--line-height: 0.98;
+  --text-title: clamp(2rem, 3.6vw, 3rem);
+  --text-title--line-height: 1.06;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-navy);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01" on, "cv11" on;
+  }
+
+  ::selection {
+    background-color: var(--color-blue);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-blue-bright);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Long Romance/Greek headlines need a smaller display size to stay on 3 lines */
+  html[lang="fr"] {
+    --text-display: clamp(2.5rem, 5vw, 4.1rem);
+  }
+
+  html[lang="el"] {
+    --text-display: clamp(2.2rem, 4.4vw, 3.6rem);
+  }
+}
+
+@utility wrap {
+  width: min(78rem, 100% - 2.5rem);
+  margin-inline: auto;
+}
+
+@utility eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+
+@utility num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+/* Faint engineering grid used behind dark panels */
+@utility grid-field {
+  background-image: linear-gradient(
+      to right,
+      rgb(255 255 255 / 0.05) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Photo treatment */
+@utility photo {
+  object-fit: cover;
+  filter: saturate(0.92) contrast(1.02);
+}

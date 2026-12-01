@@ -1,0 +1,15 @@
+﻿import { chromium } from "playwright-core";
+const b = await chromium.launch({ executablePath: "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe" });
+const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+const errors = [];
+p.on("pageerror", (e) => errors.push(String(e)));
+await p.goto("http://127.0.0.1:3200/fr/transparency", { waitUntil: "networkidle" });
+await p.getByRole("link", { name: "ΕΛ" }).first().click();
+await p.waitForLoadState("networkidle");
+console.log("switched to:", p.url());
+console.log("h1:", (await p.locator("h1").first().innerText()).slice(0, 60));
+await p.goto("http://127.0.0.1:3200/en/legal", { waitUntil: "networkidle" });
+const credits = await p.locator("#credits li").count();
+console.log("credit rows:", credits);
+console.log("errors:", errors.length ? errors.join(" | ") : "none");
+await b.close();

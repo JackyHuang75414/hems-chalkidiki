@@ -1,0 +1,11 @@
+﻿import { chromium } from "playwright-core";
+const b = await chromium.launch({ executablePath: "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe" });
+const p = await b.newPage({ viewport: { width: 1440, height: 1000 }, deviceScaleFactor: 2 });
+await p.goto("http://127.0.0.1:3200/donate", { waitUntil: "networkidle" });
+await p.waitForTimeout(400);
+await p.locator("form").first().screenshot({ path: "_screenshots/shot-donate-form.png" });
+await p.goto("http://127.0.0.1:3200/", { waitUntil: "networkidle" });
+await p.evaluate(async () => { for (let y=0;y<document.body.scrollHeight;y+=600){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,80));} window.scrollTo(0,0); });
+await p.waitForTimeout(500);
+await p.locator("#ledger > div > div.lg\\:col-span-6").first().screenshot({ path: "_screenshots/shot-ledger-card.png" });
+await b.close();

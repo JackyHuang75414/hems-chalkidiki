@@ -1,0 +1,61 @@
+
+
+===== PAGE 1 / 4 =====
+M2 – PRJ - 2026/27 – HEMS
+Fundraising
+
+===== PAGE 2 / 4 =====
+Helicopter Based Emergency Service (HEMS)
+Financing non-profit community Projects
+Develop the web-infrastructure to fundraise
+●
+a concrete non-profit community project,
+includes a webserver, and website,
+technically, and legally allowing donations,
+and fundraising.
+Based upon previous M2-PRJ HEMS
+●
+project work 2024/25 (Budgeting), 2025/26
+(Fundraising in Cryptocurrencies) for a
+non-profit initiative in Chalkdiki (Greece)
+Opportunity to learn about:
+●
+- Philantropy, Foundations + Compliance
+- Financing of socially, sustainable or
+ecologically friendly projects
+- Proof of social engagement, community
+project on your CV (alike mission
+humanitaire)
+
+===== PAGE 3 / 4 =====
+Helicopter Based Emergency Service (HEMS)
+M2 Engineering Project Group 1 - HEMS
+Deliveries:
+●
+- Website + Server of the HEMS
+- Functionality of collecting Donations (FIAT + Crypto)
+- Demonstrate functionality
+Tasks:
+●
+- Establishing a webserver and website, technically ready for donations, and
+fundraising for a non-profit project.
+- Research and design the project legally compliant for non-profit fundraising
+associations.
+- Connect functionality of the server to realword monetary transfers (FIAT +
+Crypto), matter of legal compliance.
+
+===== PAGE 4 / 4 =====
+Helicopter Based Emergency Service (HEMS)
+M2 Engineering Project Group 2 – Non-Profit Fundraising Platform
+Deliveries:
+●
+- Create a website and platform for fundraising platform for non profit community
+projects using cryptocurrency
+- Documentation of project (Overleaf)
+Tasks:
+●
+- Establishing a webserver and website, for presenting generic non-profit
+community projects, and fundraising using crypto.
+- Research and design the project legally compliant for non-profit fundraising
+associations in the EU.
+- Test and demonstrate functionality

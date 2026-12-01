@@ -1,0 +1,12 @@
+﻿import { chromium } from "playwright-core";
+const b = await chromium.launch({ executablePath: "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe" });
+const p = await b.newPage({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
+await p.goto("http://127.0.0.1:3200/", { waitUntil: "networkidle" });
+await p.evaluate(async () => { for (let y=0;y<document.body.scrollHeight;y+=700){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,100));} window.scrollTo(0,0); });
+await p.waitForTimeout(600);
+await p.screenshot({ path: "_screenshots/crop-hero.png", clip: { x: 0, y: 0, width: 1440, height: 900 } });
+const ledger = p.locator("#ledger");
+await ledger.scrollIntoViewIfNeeded();
+await p.waitForTimeout(400);
+await ledger.screenshot({ path: "_screenshots/crop-ledger.png" });
+await b.close();
