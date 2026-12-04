@@ -2,10 +2,20 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { budgetVsActual, eur, eurShort, ledger, opexTotal, treasury } from "@/lib/content";
+import { LedgerTable } from "@/components/ledger-table";
+import {
+  addressExplorer,
+  donationAddress,
+  donationConfigured,
+  treasuryAddress,
+} from "@/lib/blockchain/config";
+import { getChainLedger } from "@/lib/blockchain/ledger";
+import { budgetVsActual, eur, eurShort, ledger, treasury } from "@/lib/content";
 import { getDictionary, localePath } from "@/lib/i18n";
 import { isLocale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/i18n/metadata";
+
+export const revalidate = 30;
 
 export async function generateMetadata({
   params,
@@ -35,6 +45,25 @@ export default async function TransparencyPage({
   const p = (path: string) => localePath(locale, path);
   const tp = t.transparencyPage;
   const progress = Math.round((treasury.raised / treasury.goal) * 100);
+  const chainLedger = await getChainLedger(locale);
+  const live = donationConfigured;
+  const chainReady = chainLedger.status === "ready";
+  const stats = live
+    ? [
+        {
+          k: tp.live.statsDonations,
+          v: chainReady ? String(chainLedger.donationCount) : "—",
+        },
+        { k: tp.live.statsDonors, v: chainReady ? String(chainLedger.uniqueDonors) : "—" },
+        { k: tp.live.statsNetwork, v: "Base Sepolia" },
+        { k: tp.live.statsMode, v: tp.live.modeValue },
+      ]
+    : [
+        { k: tp.stats.raised, v: eur(treasury.raised) },
+        { k: tp.stats.donors, v: String(treasury.donors) },
+        { k: tp.stats.target, v: eurShort(treasury.goal, 2) },
+        { k: tp.stats.toProgramme, v: "100%" },
+      ];
 
   const labels = [
     tp.budget.labels.crew,
@@ -89,12 +118,7 @@ export default async function TransparencyPage({
 
       <section className="border-b border-line bg-tint">
         <div className="wrap grid gap-8 py-9 sm:grid-cols-2 lg:grid-cols-4">
-          {[
-            { k: tp.stats.raised, v: eur(treasury.raised) },
-            { k: tp.stats.donors, v: String(treasury.donors) },
-            { k: tp.stats.target, v: eurShort(treasury.goal, 2) },
-            { k: tp.stats.toProgramme, v: "100%" },
-          ].map((item) => (
+          {stats.map((item) => (
             <div key={item.k}>
               <p className="eyebrow text-muted">{item.k}</p>
               <p className="mt-2 num text-[1.45rem] leading-none">{item.v}</p>
@@ -108,7 +132,7 @@ export default async function TransparencyPage({
           <div className="lg:col-span-4">
             <p className="eyebrow text-blue">{tp.treasury.eyebrow}</p>
             <h2 className="mt-5 font-serif text-[2rem] font-light leading-tight">
-              {tp.treasury.title}
+              {live ? tp.live.treasuryTitle : tp.treasury.title}
             </h2>
           </div>
 
@@ -117,13 +141,32 @@ export default async function TransparencyPage({
               <dl className="divide-y divide-line">
                 <div className="flex flex-col gap-2 px-6 py-5 sm:flex-row sm:items-center sm:justify-between">
                   <dt className="eyebrow text-muted">{tp.treasury.rows.address}</dt>
-                  <dd className="break-all num text-[0.8rem]">{treasury.address}</dd>
+                  <dd className="break-all num text-[0.8rem]">
+                    {live ? (
+                      <a
+                        href={addressExplorer(treasuryAddress)}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-blue underline decoration-line underline-offset-4 hover:decoration-blue"
+                      >
+                        {treasuryAddress}
+                      </a>
+                    ) : (
+                      treasuryAddress
+                    )}
+                  </dd>
                 </div>
                 {[
-                  { k: tp.treasury.rows.network, v: "Base" },
+                  { k: tp.treasury.rows.network, v: live ? "Base Sepolia" : "Base" },
                   { k: tp.treasury.rows.assets, v: "ETH · USDC" },
-                  { k: tp.treasury.rows.control, v: "2-of-3 multisig" },
-                  { k: tp.treasury.rows.status, v: t.donatePage.notDeployed },
+                  {
+                    k: tp.treasury.rows.control,
+                    v: live ? tp.live.control : "2-of-3 multisig",
+                  },
+                  {
+                    k: tp.treasury.rows.status,
+                    v: live ? tp.live.status : t.donatePage.notDeployed,
+                  },
                 ].map((row) => (
                   <div key={row.k} className="flex items-center justify-between px-6 py-4">
                     <dt className="eyebrow text-muted">{row.k}</dt>
@@ -133,25 +176,59 @@ export default async function TransparencyPage({
               </dl>
             </div>
 
-            <div className="mt-5 grid gap-3 sm:grid-cols-2">
-              <div className="rounded-[4px] border border-line px-5 py-4">
-                <p className="eyebrow text-muted">{tp.treasury.raised}</p>
-                <p className="mt-2 num text-[1.1rem]">{eur(treasury.raised)}</p>
-                <div className="mt-3 h-[3px] w-full bg-tint-2">
-                  <div className="h-full bg-blue" style={{ width: `${Math.max(progress, 0.5)}%` }} />
+            {live ? (
+              <div className="mt-5 grid gap-3 sm:grid-cols-2">
+                <div className="rounded-[4px] border border-line px-5 py-4">
+                  <p className="eyebrow text-muted">{tp.live.totals}</p>
+                  {chainReady ? (
+                    <p className="mt-2 num text-[0.92rem] leading-relaxed">
+                      <span className="block">{chainLedger.totals.ETH} ETH</span>
+                      <span className="block">{chainLedger.totals.USDC} USDC</span>
+                    </p>
+                  ) : (
+                    <p className="mt-2 num text-[1.1rem]">—</p>
+                  )}
                 </div>
-                <p className="mt-2 text-[0.7rem] text-muted">
-                  {tp.treasury.progress.replace("{pct}", String(progress))}
-                </p>
+                <div className="rounded-[4px] border border-line px-5 py-4">
+                  <p className="eyebrow text-muted">{tp.live.donationContract}</p>
+                  {donationAddress && (
+                    <a
+                      href={addressExplorer(donationAddress)}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="mt-2 block text-blue"
+                    >
+                      <span className="block break-all num text-[0.68rem] leading-relaxed">
+                        {donationAddress}
+                      </span>
+                      <span className="mt-2 block text-[0.72rem] underline underline-offset-4">
+                        {tp.live.viewContract} ↗
+                      </span>
+                    </a>
+                  )}
+                </div>
               </div>
-              <div className="rounded-[4px] border border-line px-5 py-4">
-                <p className="eyebrow text-muted">{tp.treasury.paidOut}</p>
-                <p className="mt-2 num text-[1.1rem]">{eur(treasury.paidOut)}</p>
-                <p className="mt-2 text-[0.7rem] leading-relaxed text-muted">
-                  {tp.treasury.paidOutBody}
-                </p>
+            ) : (
+              <div className="mt-5 grid gap-3 sm:grid-cols-2">
+                <div className="rounded-[4px] border border-line px-5 py-4">
+                  <p className="eyebrow text-muted">{tp.treasury.raised}</p>
+                  <p className="mt-2 num text-[1.1rem]">{eur(treasury.raised)}</p>
+                  <div className="mt-3 h-[3px] w-full bg-tint-2">
+                    <div className="h-full bg-blue" style={{ width: `${Math.max(progress, 0.5)}%` }} />
+                  </div>
+                  <p className="mt-2 text-[0.7rem] text-muted">
+                    {tp.treasury.progress.replace("{pct}", String(progress))}
+                  </p>
+                </div>
+                <div className="rounded-[4px] border border-line px-5 py-4">
+                  <p className="eyebrow text-muted">{tp.treasury.paidOut}</p>
+                  <p className="mt-2 num text-[1.1rem]">{eur(treasury.paidOut)}</p>
+                  <p className="mt-2 text-[0.7rem] leading-relaxed text-muted">
+                    {tp.treasury.paidOutBody}
+                  </p>
+                </div>
               </div>
-            </div>
+            )}
           </div>
         </div>
       </section>
@@ -163,39 +240,46 @@ export default async function TransparencyPage({
               <p className="eyebrow text-blue">{tp.ledger.eyebrow}</p>
               <h2 className="mt-4 font-serif text-[2rem] font-light leading-tight">{tp.ledger.title}</h2>
             </div>
-            <p className="max-w-sm text-[0.82rem] leading-relaxed text-muted">{tp.ledger.note}</p>
+            <p className="max-w-sm text-[0.82rem] leading-relaxed text-muted">
+              {live ? tp.live.note : tp.ledger.note}
+            </p>
           </div>
 
-          <div className="mt-8 overflow-x-auto rounded-[4px] border border-line bg-paper">
-            <table className="w-full min-w-[46rem] text-left text-[0.82rem]">
-              <thead>
-                <tr className="border-b border-line text-muted">
-                  {tp.ledger.headers.map((header) => (
-                    <th key={header} className="px-5 py-3 font-normal">
-                      {header}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {ledger.map((row) => (
-                  <tr key={row.hash} className="border-b border-line last:border-0">
-                    <td className="whitespace-nowrap px-5 py-3.5 text-muted">{row.date}</td>
-                    <td className="whitespace-nowrap px-3 py-3.5 num">
-                      {row.amount} <span className="text-[0.7rem] text-muted">{row.asset}</span>
-                    </td>
-                    <td className="whitespace-nowrap px-3 py-3.5 num text-[0.75rem] text-muted">
-                      {row.from}
-                    </td>
-                    <td className="px-3 py-3.5 text-muted">{tp.ledger.purposes[row.purpose]}</td>
-                    <td className="whitespace-nowrap px-3 py-3.5 num text-[0.75rem] text-blue">
-                      {row.hash} ↗
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          {live ? (
+            <>
+              {chainLedger.status === "error" && (
+                <p
+                  className="mt-8 rounded-[4px] border border-line bg-paper px-5 py-4 text-[0.82rem] leading-relaxed text-navy"
+                  role="alert"
+                >
+                  {tp.live.unavailable}
+                </p>
+              )}
+              {chainReady && chainLedger.rows.length > 0 && (
+                <div className="mt-8">
+                  <LedgerTable rows={chainLedger.rows} copy={tp.ledger} live />
+                </div>
+              )}
+              {chainReady && chainLedger.rows.length === 0 && (
+                <p className="mt-8 rounded-[4px] border border-line bg-paper px-5 py-6 text-[0.85rem] leading-relaxed text-muted">
+                  {tp.live.empty}
+                </p>
+              )}
+              <div className="mt-10 border-t border-line pt-8">
+                <h3 className="font-serif text-[1.35rem] font-light">{tp.live.sampleTitle}</h3>
+                <p className="mt-3 max-w-2xl text-[0.78rem] leading-relaxed text-muted">
+                  {tp.live.sampleNote}
+                </p>
+                <div className="mt-5">
+                  <LedgerTable rows={ledger} copy={tp.ledger} />
+                </div>
+              </div>
+            </>
+          ) : (
+            <div className="mt-8">
+              <LedgerTable rows={ledger} copy={tp.ledger} />
+            </div>
+          )}
         </div>
       </section>
 

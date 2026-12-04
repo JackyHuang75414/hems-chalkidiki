@@ -11,9 +11,12 @@
     "shots": "node tools/screenshot.mjs"
   },
   "dependencies": {
+    "@tanstack/react-query": "5.108.4",
     "next": "15.5.29",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react-dom": "^19.1.0",
+    "viem": "2.58.8",
+    "wagmi": "3.7.12"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.0",
@@ -21,6 +24,7 @@
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
     "playwright-core": "^1.65.1",
+    "solc": "0.8.39",
     "tailwindcss": "^4.1.0",
     "typescript": "^5.9.0"
   }

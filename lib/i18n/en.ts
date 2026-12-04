@@ -270,6 +270,8 @@ export const en = {
     treasuryLabel: "Treasury",
     treasuryRows: { network: "Network", assets: "Assets", status: "Status" },
     notDeployed: "demo — not deployed",
+    testnetActive: "Base Sepolia · testnet",
+    testnetSetup: "setup mode · contract not configured",
     seeEvery: "See every transaction",
     partnerTitle: "Partner with us",
     partnerBodyA: "Foundations, helicopter operators and regional businesses: the capital programme is raised separately from operations. Write to",
@@ -300,9 +302,9 @@ export const en = {
       perMonth: "/ month",
       testMode: "Test mode — no wallet is opened and no funds move.",
       reviewKicker: "Step 2 of 2 — send",
-      reviewTitle: "Send {amount} {asset} on Base",
+      reviewTitle: "Send {amount} {asset} on Base Sepolia",
       reviewBody:
-        "Transfer to the treasury address below from any wallet. A €{eur} gift is converted at the rate shown; the treasury records the euro value at the moment of arrival.",
+        "Confirm the donation in your browser wallet. The contract forwards the full crypto amount to the treasury below. A €{eur} gift uses the indicative conversion shown; no euro value is written on-chain.",
       amountLabel: "Amount",
       networkLabel: "Network",
       treasuryLabel: "Treasury",
@@ -322,6 +324,41 @@ export const en = {
       doneOnce: " once",
       reference: "Reference",
       backToForm: "Back to the form",
+      chain: {
+        testnetMode:
+          "Base Sepolia testnet — use only valueless test assets. Never send mainnet funds.",
+        connect: "Connect browser wallet",
+        connecting: "Connecting…",
+        disconnect: "Disconnect",
+        wrongNetwork: "Wrong network. Switch to Base Sepolia before continuing.",
+        switchNetwork: "Switch to Base Sepolia",
+        switching: "Switching…",
+        noWallet:
+          "No compatible browser wallet was found. Install or enable one to use the testnet flow.",
+        approve: "Approve USDC with wallet",
+        send: "Send test donation with wallet",
+        approving: "USDC approval submitted. Waiting for confirmation…",
+        approved:
+          "USDC spending approved. The donation requires a separate wallet confirmation.",
+        usdcSteps:
+          "USDC uses two separate wallet confirmations: spending approval, then the donation.",
+        confirming: "Donation submitted. Waiting for one confirmation…",
+        viewPending: "View pending transaction",
+        rejected: "The wallet request was cancelled. Nothing was sent.",
+        error:
+          "The transaction could not be sent. Check the wallet, test balance and network, then try again.",
+        reverted: "The transaction reverted on-chain. No donation was recorded.",
+        confirmedKicker: "Base Sepolia · confirmed",
+        confirmedTitle: "Test donation confirmed on-chain.",
+        confirmedBody:
+          "{amount} {asset} was recorded by the donation contract. This used test assets only; no real funds moved.",
+        hash: "Transaction hash",
+        viewBasescan: "View on BaseScan",
+        viewLedger: "View the public ledger",
+        another: "Make another test donation",
+        rateHint:
+          "Indicative demo conversion: 1 ETH = €2,750 and 1 USDC = €1. No price oracle is used.",
+      },
     },
   },
   transparencyPage: {
@@ -369,6 +406,29 @@ export const en = {
         general: "General fund",
         hour: "One flight hour",
       },
+    },
+    live: {
+      treasuryTitle: "One test treasury. Every donation verifiable.",
+      network: "Base Sepolia testnet",
+      status: "Live testnet · valueless assets",
+      control: "Test treasury — verify on BaseScan",
+      statsDonations: "On-chain test donations",
+      statsDonors: "Unique donors",
+      statsNetwork: "Network",
+      statsMode: "Mode",
+      modeValue: "Test assets only",
+      note:
+        "Live DonationReceived events from the Base Sepolia contract. Every row links to BaseScan; sample rows are never mixed into these results.",
+      empty:
+        "No donation events have been emitted by this contract yet. Complete a test donation, then revisit this page.",
+      unavailable:
+        "The live ledger cannot be loaded. Check the Base Sepolia RPC and HEMS_DEPLOYMENT_BLOCK. No sample data has been substituted for live results.",
+      sampleTitle: "Sample data — not on-chain",
+      sampleNote:
+        "These original demonstration rows are shown separately for layout review. They are excluded from all testnet totals.",
+      donationContract: "Donation contract",
+      viewContract: "View contract on BaseScan",
+      totals: "Test assets forwarded",
     },
     budget: {
       eyebrow: "03 — Budget against reality",

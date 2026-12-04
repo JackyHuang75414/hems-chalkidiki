@@ -1,7 +1,7 @@
 # 交接文件：HEMS Chalkidiki 網站前端（給 Kimi 的完整工作規格）
 
 > 讀完這份再動手。這不是「改一個頁面」的任務，而是把一個 **14 頁、三語、內容驅動** 的非營利募款網站做完整。
-> 最後更新：2026-11-27。工作目錄：`D:\软件工程\Engineering Project - HEMS`。
+> 最後更新：2026-12-04（Base Sepolia slice）。工作目錄：`D:\软件工程\Engineering Project - HEMS`。
 
 ---
 
@@ -12,10 +12,10 @@
 | 專案 | EFREI Paris M2 Engineering Project 2026/27，**第 1 組** |
 | 網站對象 | 希臘 Chalkidiki（哈爾基迪基）的**非營利直升機緊急醫療服務 HEMS** |
 | 網站目的 | 讓訪客理解需求 → 相信組織 → **用加密貨幣捐款**，並能自己查帳 |
-| 技術棧 | Next.js **15.5.29**（App Router）+ React 19 + TypeScript 5.9 + Tailwind CSS **v4** |
+| 技術棧 | Next.js **15.5.29**（App Router）+ React 19 + TypeScript 5.9 + Tailwind CSS **v4**；wagmi/viem/TanStack Query；Solidity 0.8.39（npm solc） |
 | 語言 | **English（預設）/ Français / Ελληνικά**，三語都要完整，不可只做英文 |
-| 目前狀態 | v4：14 個 route、三語內容、News、SEO／分享圖與 feed 已完成；捐款仍是明確標示的 test mode |
-| 你的任務 | 優先接 wallet／Base Sepolia／indexer 與真實帳本，再補真實訪談、法規法源及母語校對 |
+| 目前狀態 | 14 個 route／三語內容完整；Base Sepolia 合約、wallet、receipt 與直接事件帳本已實作並通過 mock 驗證；尚未實際部署或發送真實測試網捐款 |
+| 你的任務 | 先依 `docs/BASE_SEPOLIA.md` 在本機完成真實 testnet 部署與 ETH/USDC 驗收，再補真實訪談、法規法源及母語校對 |
 
 ⚠️ **HEMS = Helicopter Emergency Medical Service（直升機緊急醫療服務），不是 Home Energy Management System。**
 
@@ -39,6 +39,17 @@
 4. Lighthouse mobile 分數尚未量測；本輪只完成手動無障礙改善與 Playwright 檢查，不可宣稱已達 85／95／90／90。
 5. FR/EL 仍需母語者校對，尤其法律頁。
 6. 訂閱表單目前僅 UI demo，不會儲存或寄送 email；需要實際訂閱時再接後端與同意紀錄。
+
+### 0.2 Base Sepolia 實作交接（2026-12-04）
+
+本小節取代 0.1「還沒做」第 1／2 點的舊狀態：
+
+- **合約與工具已完成**：`contracts/HEMSDonation.sol` 將 ETH 全額、USDC 精確金額直接轉入 immutable treasury；沒有 owner/withdraw/pause/upgrade。`tools/contracts/` 可重現編譯、部署、read-only bytecode/immutables 檢查與 smoke tests。
+- **捐款 UI 已完成**：wagmi injected connector、Base Sepolia 強制切鏈、錯誤網路阻擋、ETH donation、USDC 精確 approve＋獨立 donation、pending/rejected/reverted/error、success receipt、完整 hash 與 BaseScan/ledger 連結。未設定合約時不觸發錢包，仍是明示 setup demo。
+- **透明帳本已完成**：`lib/blockchain/ledger.ts` 從 `HEMS_DEPLOYMENT_BLOCK` 分段讀取 `DonationReceived`，計算 live totals/donors 並列出最新 50 筆；live 與六筆 sample 明確分區。RPC 或設定失敗只顯示錯誤，不會用 sample 冒充。
+- **驗證已跑**：合約 compile/smoke tests；production 57 routes／95 項、0 失敗；本機 mock wallet/RPC 12 項、0 失敗、0 console error，含完整 hash 與整數 100 USDC 格式化。
+- **不可誤稱已完成**：mock hash 僅供 UI 驗證，不是 Base Sepolia 交易。目前沒有部署地址、deployment block 或真實捐款 hash。下一位必須依 `docs/BASE_SEPOLIA.md`，在本機 `.env.local` 使用 testnet-only deployer/gas/treasury 實際部署並完成 ETH＋USDC BaseScan 驗收；私鑰與助記詞不可貼到聊天或 Git。
+- 本切片刻意不含 DB/indexer、NFT receipt、自動月扣、email backend、admin dashboard、mainnet 部署。歐元換算僅指示性，月捐不會自動扣款。
 
 ---
 

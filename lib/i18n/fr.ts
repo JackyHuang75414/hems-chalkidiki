@@ -273,6 +273,8 @@ export const fr: Dictionary = {
     treasuryLabel: "Trésorerie",
     treasuryRows: { network: "Réseau", assets: "Actifs", status: "Statut" },
     notDeployed: "démo — non déployé",
+    testnetActive: "Base Sepolia · réseau de test",
+    testnetSetup: "mode configuration · contrat non configuré",
     seeEvery: "Voir chaque transaction",
     partnerTitle: "Devenir partenaire",
     partnerBodyA:
@@ -304,9 +306,9 @@ export const fr: Dictionary = {
       perMonth: "/ mois",
       testMode: "Mode test — aucun portefeuille n'est ouvert et aucun fonds ne circule.",
       reviewKicker: "Étape 2 sur 2 — envoyer",
-      reviewTitle: "Envoyez {amount} {asset} sur Base",
+      reviewTitle: "Envoyez {amount} {asset} sur Base Sepolia",
       reviewBody:
-        "Transférez à l'adresse de trésorerie ci-dessous depuis n'importe quel portefeuille. Un don de {eur} € est converti au taux indiqué ; la trésorerie enregistre la valeur en euros au moment de l'arrivée.",
+        "Confirmez le don dans le portefeuille du navigateur. Le contrat transfère la totalité des cryptoactifs à la trésorerie ci-dessous. Un don de {eur} € utilise la conversion indicative affichée ; aucune valeur en euros n'est inscrite on-chain.",
       amountLabel: "Montant",
       networkLabel: "Réseau",
       treasuryLabel: "Trésorerie",
@@ -326,6 +328,41 @@ export const fr: Dictionary = {
       doneOnce: " ponctuel",
       reference: "Référence",
       backToForm: "Revenir au formulaire",
+      chain: {
+        testnetMode:
+          "Réseau de test Base Sepolia — utilisez uniquement des actifs de test sans valeur. N'envoyez jamais de fonds du réseau principal.",
+        connect: "Connecter le portefeuille du navigateur",
+        connecting: "Connexion…",
+        disconnect: "Déconnecter",
+        wrongNetwork: "Mauvais réseau. Passez à Base Sepolia avant de continuer.",
+        switchNetwork: "Passer à Base Sepolia",
+        switching: "Changement de réseau…",
+        noWallet:
+          "Aucun portefeuille compatible n'a été trouvé. Installez ou activez une extension pour utiliser le réseau de test.",
+        approve: "Autoriser l'USDC avec le portefeuille",
+        send: "Envoyer le don de test avec le portefeuille",
+        approving: "Autorisation USDC envoyée. En attente de confirmation…",
+        approved:
+          "La dépense d'USDC est autorisée. Le don nécessite une confirmation séparée dans le portefeuille.",
+        usdcSteps:
+          "L'USDC nécessite deux confirmations distinctes : l'autorisation de dépense, puis le don.",
+        confirming: "Don envoyé. En attente d'une confirmation…",
+        viewPending: "Voir la transaction en attente",
+        rejected: "La demande a été annulée dans le portefeuille. Rien n'a été envoyé.",
+        error:
+          "La transaction n'a pas pu être envoyée. Vérifiez le portefeuille, le solde de test et le réseau, puis réessayez.",
+        reverted: "La transaction a échoué on-chain. Aucun don n'a été enregistré.",
+        confirmedKicker: "Base Sepolia · confirmé",
+        confirmedTitle: "Don de test confirmé on-chain.",
+        confirmedBody:
+          "{amount} {asset} a été enregistré par le contrat de don. Seuls des actifs de test ont été utilisés ; aucun fonds réel n'a été déplacé.",
+        hash: "Hash de transaction",
+        viewBasescan: "Voir sur BaseScan",
+        viewLedger: "Voir le registre public",
+        another: "Faire un autre don de test",
+        rateHint:
+          "Conversion indicative pour la démo : 1 ETH = 2 750 € et 1 USDC = 1 €. Aucun oracle de prix n'est utilisé.",
+      },
     },
   },
   transparencyPage: {
@@ -373,6 +410,29 @@ export const fr: Dictionary = {
         general: "Fonds général",
         hour: "Une heure de vol",
       },
+    },
+    live: {
+      treasuryTitle: "Une trésorerie de test. Chaque don est vérifiable.",
+      network: "Réseau de test Base Sepolia",
+      status: "Testnet actif · actifs sans valeur",
+      control: "Trésorerie de test — à vérifier sur BaseScan",
+      statsDonations: "Dons de test on-chain",
+      statsDonors: "Donateurs uniques",
+      statsNetwork: "Réseau",
+      statsMode: "Mode",
+      modeValue: "Actifs de test uniquement",
+      note:
+        "Événements DonationReceived réels du contrat Base Sepolia. Chaque ligne renvoie à BaseScan ; aucune ligne d'exemple n'est mélangée à ces résultats.",
+      empty:
+        "Ce contrat n'a encore émis aucun événement de don. Effectuez un don de test, puis revenez sur cette page.",
+      unavailable:
+        "Le registre réel ne peut pas être chargé. Vérifiez le RPC Base Sepolia et HEMS_DEPLOYMENT_BLOCK. Aucune donnée d'exemple n'a remplacé les résultats réels.",
+      sampleTitle: "Données d'exemple — hors chaîne",
+      sampleNote:
+        "Ces lignes de démonstration sont présentées séparément pour vérifier la mise en page. Elles sont exclues de tous les totaux du testnet.",
+      donationContract: "Contrat de don",
+      viewContract: "Voir le contrat sur BaseScan",
+      totals: "Actifs de test transférés",
     },
     budget: {
       eyebrow: "03 — Budget contre réalité",

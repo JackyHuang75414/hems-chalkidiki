@@ -1,0 +1,29 @@
+{
+  "language": "Solidity",
+  "sources": {
+    "contracts/HEMSDonation.sol": {
+      "content": "// SPDX-License-Identifier: MIT\npragma solidity 0.8.39;\n\ninterface IERC20TransferFrom {\n    function transferFrom(address from, address to, uint256 amount) external returns (bool);\n}\n\n/// @title HEMSDonation\n/// @notice Forwards ETH and USDC donations directly to an immutable treasury.\n/// @dev There is deliberately no owner, withdrawal function, pause, or upgrade path.\ncontract HEMSDonation {\n    address public immutable treasury;\n    address public immutable usdc;\n\n    event DonationReceived(\n        address indexed donor,\n        address indexed asset,\n        uint256 amount,\n        bytes32 indexed ref\n    );\n\n    error ZeroAddress();\n    error ZeroAmount();\n    error TreasuryTransferFailed();\n    error USDCTransferFailed();\n    error DirectTransferNotAllowed();\n\n    constructor(address treasuryAddress, address usdcAddress) {\n        if (treasuryAddress == address(0) || usdcAddress == address(0)) {\n            revert ZeroAddress();\n        }\n\n        treasury = treasuryAddress;\n        usdc = usdcAddress;\n    }\n\n    /// @notice Donate ETH and associate the transfer with an off-chain ref.\n    /// @param ref A caller-chosen 32-byte ref; it must not contain personal data.\n    function donateETH(bytes32 ref) external payable {\n        if (msg.value == 0) revert ZeroAmount();\n\n        (bool success,) = treasury.call{value: msg.value}(\"\");\n        if (!success) revert TreasuryTransferFailed();\n\n        emit DonationReceived(msg.sender, address(0), msg.value, ref);\n    }\n\n    /// @notice Transfer an approved USDC donation directly from the donor to the treasury.\n    /// @dev Accepts ERC-20s with no return value, but rejects false returns and failed calls.\n    function donateUSDC(uint256 amount, bytes32 ref) external {\n        if (amount == 0) revert ZeroAmount();\n\n        (bool success, bytes memory returnData) = usdc.call(\n            abi.encodeWithSelector(\n                IERC20TransferFrom.transferFrom.selector,\n                msg.sender,\n                treasury,\n                amount\n            )\n        );\n\n        if (!success) revert USDCTransferFailed();\n        if (returnData.length == 0) {\n            if (usdc.code.length == 0) revert USDCTransferFailed();\n        } else if (!abi.decode(returnData, (bool))) {\n            revert USDCTransferFailed();\n        }\n\n        emit DonationReceived(msg.sender, usdc, amount, ref);\n    }\n\n    /// @dev Plain ETH transfers revert so every accepted ETH donation emits an event.\n    receive() external payable {\n        revert DirectTransferNotAllowed();\n    }\n\n    /// @dev Unknown calls also revert; the contract has no arbitrary call entry point.\n    fallback() external payable {\n        revert DirectTransferNotAllowed();\n    }\n}\n"
+    }
+  },
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "evmVersion": "cancun",
+    "metadata": {
+      "bytecodeHash": "ipfs"
+    },
+    "outputSelection": {
+      "*": {
+        "*": [
+          "abi",
+          "evm.bytecode.object",
+          "evm.deployedBytecode.object",
+          "evm.deployedBytecode.immutableReferences",
+          "evm.methodIdentifiers"
+        ]
+      }
+    }
+  }
+}

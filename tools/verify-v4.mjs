@@ -134,7 +134,7 @@ for (const path of mobilePaths) {
 async function capture(path, name, width = 1440, height = 1000) {
   const shot = await context.newPage();
   await shot.setViewportSize({ width, height });
-  await shot.goto(BASE + path, { waitUntil: "networkidle" });
+  await shot.goto(BASE + path, { waitUntil: "domcontentloaded", timeout: 60_000 });
   await shot.evaluate(async () => {
     const step = innerHeight * 0.8;
     for (let y = 0; y < document.body.scrollHeight; y += step) {

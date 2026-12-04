@@ -17,6 +17,15 @@
 
 利害關係人：指導教授、Chalkidiki 地方醫療/市政、潛在捐款人（居民＋觀光客）、大額捐款人/基金會、希臘非營利監管機關。
 
+### 1.1 目前實作狀態（2026-12-04 Base Sepolia slice）
+
+- `contracts/HEMSDonation.sol` 是 immutable treasury/USDC forwarder：`donateETH(bytes32)`、`donateUSDC(uint256,bytes32)` 與 `DonationReceived` event；無 owner、withdraw、pause、upgrade 或任意呼叫。編譯與部署工具在 `tools/contracts/`，重現資料在 `contracts/artifacts/`。
+- 前端使用 wagmi injected connector，只允許 Base Sepolia (`84532`)。未設定合約時維持明示 setup demo；設定後才要求連接錢包。ETH 一筆交易；USDC 先精確額度 approve，再由使用者第二次確認 donation。
+- 完成頁必須等到 success receipt，顯示完整 transaction hash 與 BaseScan 連結。透明頁以 `HEMS_DEPLOYMENT_BLOCK` 為起點直接讀取合約事件，live rows/totals 與六筆 sample rows 分開；RPC 或設定失敗不得用 sample 冒充 live。
+- 指示性歐元換算不是 oracle，也不會寫入鏈上。月捐仍是手動 pledge；receipt email 不儲存、不寄送。
+- 合約 compile/smoke tests、TypeScript、production build、57 routes/95 項 production checks，以及本機 mock wallet/RPC 整合測試均已執行。**mock transaction 不是真實測試網交易；目前沒有可聲稱的部署地址或真實捐款 hash。**
+- 實際演示尚需操作者在本機 `.env.local` 提供 testnet-only deployer、Base Sepolia gas、測試 treasury、合約地址與 deployment block。完整步驟見 `docs/BASE_SEPOLIA.md`；私鑰/助記詞不得貼到聊天或 Git。
+
 ## 2. 醫療與地理背景（網站「Why」頁素材）
 
 - 全區 2,918 km²、人口 105,908（2011 普查），人口密度 36.29 人/km²（德國 234.90）。

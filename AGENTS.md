@@ -88,9 +88,9 @@ EFREI Paris **M2 Engineering Project 2026/27**：替希臘 **Chalkidiki（哈爾
 - [ ] 是否已有 Stripe/Mollie 以外的替代方案（若之後取得法人）。
 - [ ] 報告（Overleaf）模板與章節分工。
 
-## 10. 目前進度（2026-11-27 v4）
+## 10. 目前進度（2026-12-04 v5 / Base Sepolia slice）
 
-**網站 v4（14 route、三語、57 個內容頁＋6 個本地化 feed）**
+**網站（14 route、三語、57 個內容頁＋6 個本地化 feed）**
 | 路由 | 內容 |
 |---|---|
 | `/{locale}` | Hero、信任帶、The gap、The plan、Costs、Why crypto、Ledger 預覽、Donate、Accountability、**Latest updates**、Closing CTA |
@@ -98,8 +98,8 @@ EFREI Paris **M2 Engineering Project 2026/27**：替希臘 **Chalkidiki（哈爾
 | `/{locale}/how-it-works` | 四步派遣、臨床治理、安全與維修 |
 | `/{locale}/fleet` | H145 規格、基地選址、機隊與人員 |
 | `/{locale}/crypto` | 為何不能收卡、捐款去向、USDC/ETH、不可逆提醒 |
-| `/{locale}/donate` | 三步驟加密捐款流程，test mode；收據 email 選填；月捐明示為手動 pledge |
-| `/{locale}/transparency` | 金庫、多簽、逐筆帳本、預算 vs 實際、文件（數字仍是 demo） |
+| `/{locale}/donate` | 未設定時為 setup demo；設定後連接 injected wallet、強制 Base Sepolia、ETH/USDC 捐款、精確 USDC approve＋第二次確認、success receipt、完整 hash/BaseScan；月捐仍是手動 pledge |
+| `/{locale}/transparency` | 直接讀取 `DonationReceived` 的 live rows/totals，與 sample rows 分開；完整 BaseScan 連結；預算 vs 實際仍是 demo；RPC/設定失敗不混入假資料 |
 | `/{locale}/news` | 新聞列表、分類篩選、RSS／JSON feed、訂閱 UI（demo，不寄送不儲存） |
 | `/{locale}/news/feed.xml`、`feed.json` | 三語 RSS 2.0／JSON Feed 1.1，各 6 篇 |
 | `/{locale}/news/[slug]` | 6 篇 × 3 語；作者、圖說、小標、前後篇、相關文章、複製連結、動態 OG 圖 |
@@ -112,7 +112,7 @@ EFREI Paris **M2 Engineering Project 2026/27**：替希臘 **Chalkidiki（哈爾
 
 **簡報**：`docs/HEMS_Focus5_Project_and_Risk.pptx`（11 頁，**英文**），由 `tools/build_deck_en.py` 產生。
 
-驗證：`pnpm typecheck`、`pnpm build` 無警告通過；`node tools/verify-v4.mjs` 共 **95 項、0 失敗、0 console error**。桌面與手機截圖在 `_screenshots/v4-*.png`，結果在 `_screenshots/verification-v4.json`。Lighthouse 分數尚未量測。
+驗證：合約 compile/smoke tests 通過；`node tools/verify-v4.mjs` 共 **95 項、0 失敗、0 console error**；`node tools/verify-v5.mjs` 的本機 mock wallet/RPC 驗證共 **12 項、0 失敗、0 console error**，含錯誤網路、ETH、精確 USDC 兩階段交易、完整 hash、100 USDC 帳本格式與 390px。截圖與 JSON 在 `_screenshots/`。**mock 測試不是真實鏈上交易；目前尚無部署地址或真實捐款 hash。** 實際部署/驗收依 `docs/BASE_SEPOLIA.md`，需要本機 testnet-only deployer、gas 與 test treasury。Lighthouse 分數尚未量測。
 
 ## 11. Focus n°5 簡報結構（2026-11-27 14:00）
 
@@ -124,6 +124,7 @@ EFREI Paris **M2 Engineering Project 2026/27**：替希臘 **Chalkidiki（哈爾
 AGENTS.md                     # 本檔（自動載入的長期記憶）
 docs/project-memory.md        # 詳細專案檔案
 docs/HANDOVER_KIMI.md         # 前端交接規格（Kimi）：14 頁 IA、News 規格、驗收標準
+docs/BASE_SEPOLIA.md           # Base Sepolia 部署、真實錢包驗收與 mock 測試手冊
 docs/HEMS_Focus5_Project_and_Risk.pptx # Focus 5 簡報（英文）
 docs/source-text/*.txt        # 4 份 PDF 的文字萃取
 app/[locale]/                 # Next.js App Router 頁面、feed route handlers、OG/Twitter image
@@ -135,17 +136,21 @@ app/sitemap.ts, app/robots.ts # SEO
 components/                   # header（含手機抽屜）/ footer / brand / budget-bars / donate-form
                               # page-blocks（PageHero/Steps/Cards/CtaBand）/ news-card / contact-form
 lib/content.ts                # 內容與數據的單一來源（含 ledger 範例、treasury、tiers）
+lib/blockchain/               # Base Sepolia chain/config、ABI、wagmi、直接事件帳本
+contracts/                    # HEMSDonation、可重現 artifacts、部署/檢查說明
 public/photos/                # 照片 + credits.json（CC 授權）
 tools/build_deck_en.py        # 重新產生英文簡報
 tools/extract_pdfs.py         # 重新萃取 PDF 文字
 tools/screenshot.mjs          # 舊版桌面/手機截圖（會先滾動載入 lazy 圖片）
 tools/verify-v4.mjs           # 正式版 95 項驗證＋v4 截圖（伺服器須在 127.0.0.1:3200）
+tools/verify-v5.mjs           # mock injected wallet/RPC 整合驗證（不發送真實交易）
+tools/contracts/              # solc 編譯、Base Sepolia 部署、read-only 檢查、smoke tests
 tools/build_icons.py          # 重新產生 ICO、512 PNG 與 180 Apple icon
-_screenshots/                 # 截圖與 verification-v4.json（gitignore）
+_screenshots/                 # 截圖與 verification-v4/v5.json（gitignore）
 *.pdf                         # 原始資料（勿改動）
 ```
 
-之後新增：`contracts/`（Solidity + Foundry）、`app/api/`（捐款 webhook、收據）、`db/`。
+本切片不新增後端 DB/indexer、NFT、自動扣款、email backend 或管理後台。合約使用 npm `solc@0.8.39`，不需要 Foundry；真實部署步驟見 `docs/BASE_SEPOLIA.md`。
 
 **前端交接**：2026-11-27 起由 Kimi 接手前端擴充，規格見 `docs/HANDOVER_KIMI.md`（14 頁、News 列表＋文章頁、三語、驗收清單）。接手者不得改動本檔第 8 節的三個前提與第 4 節的數字。
 

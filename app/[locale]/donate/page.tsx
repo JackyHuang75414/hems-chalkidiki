@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DonateForm } from "@/components/donate-form";
-import { eurShort, opexTotal, opexValues, treasury } from "@/lib/content";
+import { eurShort, opexTotal, opexValues } from "@/lib/content";
+import { donationConfigured, treasuryAddress } from "@/lib/blockchain/config";
 import { getDictionary, localePath } from "@/lib/i18n";
 import { isLocale } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/i18n/metadata";
@@ -68,6 +69,7 @@ export default async function DonatePage({
             copy={t.donatePage.form}
             initialAmount={initialAmount}
             reference="HEMS"
+            ledgerHref={p("/transparency")}
           />
         </div>
 
@@ -100,12 +102,12 @@ export default async function DonatePage({
           >
             <p className="eyebrow text-white/50">{t.donatePage.treasuryLabel}</p>
             <p className="mt-3 break-all num text-[0.76rem] leading-relaxed text-white/85">
-              {treasury.address}
+              {treasuryAddress}
             </p>
             <dl className="mt-5 space-y-2.5 border-t border-white/15 pt-4 text-[0.74rem]">
               <div className="flex justify-between gap-4">
                 <dt className="text-white/45">{t.donatePage.treasuryRows.network}</dt>
-                <dd className="num text-white/85">Base</dd>
+                <dd className="num text-white/85">Base Sepolia</dd>
               </div>
               <div className="flex justify-between gap-4">
                 <dt className="text-white/45">{t.donatePage.treasuryRows.assets}</dt>
@@ -113,7 +115,9 @@ export default async function DonatePage({
               </div>
               <div className="flex justify-between gap-4">
                 <dt className="text-white/45">{t.donatePage.treasuryRows.status}</dt>
-                <dd className="num text-white/85">{t.donatePage.notDeployed}</dd>
+                <dd className="num text-white/85">
+                  {donationConfigured ? t.donatePage.testnetActive : t.donatePage.testnetSetup}
+                </dd>
               </div>
             </dl>
             <Link
