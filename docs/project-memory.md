@@ -26,6 +26,7 @@
 - 合約 compile/smoke tests、TypeScript、production build、57 routes/95 項 production checks，以及本機 mock wallet/RPC 整合測試均已執行。**mock transaction 不是真實測試網交易；目前沒有可聲稱的部署地址或真實捐款 hash。**
 - 本機已在被 Git 忽略的 `.env.local` 產生獨立 testnet-only deployer／treasury，私鑰未輸出到聊天或 Git；2026-12-06 透過真實 RPC 確認 deployer 的 Base Sepolia ETH 與 canonical USDC 餘額皆為 0。尚需 gas、test USDC、合約地址與 deployment block；完整步驟見 `docs/BASE_SEPOLIA.md`。
 - `tools/verify-v6.mjs` 已加入真實鏈上瀏覽器驗收程序：使用真實 RPC／receipts／events／canonical USDC Transfer，不用 mock；需 `HEMS_REAL_TESTNET_CONFIRM=YES` 才會發送交易，並先檢查 chain、部署碼、immutable addresses、餘額與 allowance。**目前僅驗證語法與未授權時不發送交易的安全 guard，尚未執行真實捐款。** 私鑰/助記詞不得貼到聊天或 Git。
+- 公開 test donor 是 `0xEc06531Dfb51Ea8E7a0CB11D5721749DcFB3dB80`；至少需 0.00232 Base Sepolia ETH＋5 canonical USDC，建議由現有測試錢包轉入 0.01 ETH＋10 USDC 以保留 gas 餘裕。2026-12-06 確認 Circle faucet 使用 reCAPTCHA、Superchain 要登入且使用 reCAPTCHA、Chainlink native ETH 要 Ethereum Mainnet ≥1 LINK、Triangle 服務暫停；這些 claim 均未完成，也不得繞過驗證或使用主網資產門檻。
 
 ## 2. 醫療與地理背景（網站「Why」頁素材）
 
