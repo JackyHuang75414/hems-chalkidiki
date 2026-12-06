@@ -69,6 +69,7 @@ public/photos/         CC-licensed photography + credits.json
 tools/contracts/       compile, deploy, check and contract smoke-test scripts
 tools/verify-v4.mjs    95-check production regression suite
 tools/verify-v5.mjs    mocked wallet/RPC integration checks (no real transactions)
+tools/verify-v6.mjs    real-chain browser acceptance; requires funded local test account
 docs/                  handover, Base Sepolia guide, research and Focus 5 deck
 ```
 

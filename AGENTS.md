@@ -88,7 +88,7 @@ EFREI Paris **M2 Engineering Project 2026/27**：替希臘 **Chalkidiki（哈爾
 - [ ] 是否已有 Stripe/Mollie 以外的替代方案（若之後取得法人）。
 - [ ] 報告（Overleaf）模板與章節分工。
 
-## 10. 目前進度（2026-12-04 v5 / Base Sepolia slice）
+## 10. 目前進度（2026-12-06 v5 / Base Sepolia slice）
 
 **網站（14 route、三語、57 個內容頁＋6 個本地化 feed）**
 | 路由 | 內容 |
@@ -112,7 +112,7 @@ EFREI Paris **M2 Engineering Project 2026/27**：替希臘 **Chalkidiki（哈爾
 
 **簡報**：`docs/HEMS_Focus5_Project_and_Risk.pptx`（11 頁，**英文**），由 `tools/build_deck_en.py` 產生。
 
-驗證：合約 compile/smoke tests 通過；`node tools/verify-v4.mjs` 共 **95 項、0 失敗、0 console error**；`node tools/verify-v5.mjs` 的本機 mock wallet/RPC 驗證共 **12 項、0 失敗、0 console error**，含錯誤網路、ETH、精確 USDC 兩階段交易、完整 hash、100 USDC 帳本格式與 390px。截圖與 JSON 在 `_screenshots/`。**mock 測試不是真實鏈上交易；目前尚無部署地址或真實捐款 hash。** 實際部署/驗收依 `docs/BASE_SEPOLIA.md`，需要本機 testnet-only deployer、gas 與 test treasury。Lighthouse 分數尚未量測。
+驗證：合約 compile/smoke tests 通過；`node tools/verify-v4.mjs` 共 **95 項、0 失敗、0 console error**；`node tools/verify-v5.mjs` 的本機 mock wallet/RPC 驗證共 **12 項、0 失敗、0 console error**，含錯誤網路、ETH、精確 USDC 兩階段交易、完整 hash、100 USDC 帳本格式與 390px。截圖與 JSON 在 `_screenshots/`。**mock 測試不是真實鏈上交易；目前尚無部署地址或真實捐款 hash。** 實際部署/驗收依 `docs/BASE_SEPOLIA.md`。本機被 Git 忽略的 `.env.local` 已產生 testnet-only deployer／treasury，但 2026-12-06 真實 RPC 確認 ETH／USDC 餘額皆為 0。`tools/verify-v6.mjs` 是真實 RPC／鏈上交易驗收腳本，需明確 `HEMS_REAL_TESTNET_CONFIRM=YES`；目前僅通過語法與安全 guard 檢查，尚未執行真實捐款。Lighthouse 分數尚未量測。
 
 ## 11. Focus n°5 簡報結構（2026-11-27 14:00）
 
@@ -144,9 +144,10 @@ tools/extract_pdfs.py         # 重新萃取 PDF 文字
 tools/screenshot.mjs          # 舊版桌面/手機截圖（會先滾動載入 lazy 圖片）
 tools/verify-v4.mjs           # 正式版 95 項驗證＋v4 截圖（伺服器須在 127.0.0.1:3200）
 tools/verify-v5.mjs           # mock injected wallet/RPC 整合驗證（不發送真實交易）
+tools/verify-v6.mjs           # 真實 Base Sepolia RPC／鏈上交易瀏覽器驗收（需測試幣與明確授權）
 tools/contracts/              # solc 編譯、Base Sepolia 部署、read-only 檢查、smoke tests
 tools/build_icons.py          # 重新產生 ICO、512 PNG 與 180 Apple icon
-_screenshots/                 # 截圖與 verification-v4/v5.json（gitignore）
+_screenshots/                 # 截圖與 verification-v4/v5/v6.json（gitignore）
 *.pdf                         # 原始資料（勿改動）
 ```
 
